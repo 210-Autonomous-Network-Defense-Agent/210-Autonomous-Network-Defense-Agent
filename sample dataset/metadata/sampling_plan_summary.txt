@@ -1,0 +1,67 @@
+MAIN CAPSTONE DATASET — SAMPLING PLAN
+======================================
+Random seed: 42
+Normal record allocation: proportional by original source file
+Allocation method: largest remainder method
+
+Host records: 800,000
+Network records: 700,000
+Snort alerts: 2,751
+TOTAL: 1,502,751
+
+HOST COUNTS
+Original: 1,670,297
+Normal sampled: 798,774
+Non-normal retained: 518
+Parsing exceptions retained: 708
+
+NETWORK COUNTS
+Original: 6,877,157
+Normal sampled: 602,757
+Valid non-normal retained: 97,241
+Irregular attack exceptions retained: 2
+Irregular normal records excluded: 13,167
+
+HOST SELECTION BY LOG TYPE
+audit: 139,629
+auth: 42,732
+filebeat: 194,870
+syslog: 153,348
+windows: 269,421
+
+NETWORK SELECTION BY PERIOD
+Week1_Day1-2_05262021-05272021: 21,227
+Week1_Day3_05282021: 12,310
+Week1_Day4_05292021: 4,925
+Week1_Day5_05302021: 4,344
+Week2_Day1_05312021: 13,067
+Week2_Day2_06012021: 371
+Week2_Day3_06022021: 50,747
+Week2_Day4_06032021: 34,155
+Week2_Day5-7_06042021-06062021: 27,349
+Week3_Day1_06072021: 30,335
+Week3_Day2_06082021: 9,108
+Week3_Day3_06092021: 19,369
+Week3_Day4_06102021: 9,169
+Week3_Day5-7_06112021-06132021: 34,589
+Week4_Day03_06162021: 24,582
+Week4_Day1_06152021: 19,196
+Week4_Day2_06152021: 16,503
+Week4_Day3_7_06162021_06202021: 35,854
+Week4_Day4_06172021: 20,488
+Week5_Day1_06212021: 26,488
+Week5_Day2_06222021: 18,180
+Week5_Day3_06232021: 19,177
+Week5_Day4_06242021: 10,199
+Week5_Day5-6_06252021-06262021: 40,261
+Week5_Day6_06272021: 15,301
+Week6_Day2_06292021: 79,092
+Week6_Day3_06302021: 43,504
+Week6_Day4_07012021: 16,997
+Week6_Day5_07022021_part1: 8,882
+Week6_Day5_07022021_part2: 16,192
+Week6_Day6-7_07032021-07042021: 18,039
+
+No original source files were modified.
+This file documents the planned selection; it does not mean
+that the selected dataset records have already been copied.

@@ -1,0 +1,968 @@
+LogEvent,Activity,Stage,DefenderResponse,Signature
+2021-06-16:08:08:16,756 DEBUG    [connectionpool.py:208] Starting new HTTP connection (1): 127.0.0.1,Normal,Benign,Benign,None
+2021-06-16:08:08:29,866 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:47161/session/3f7448df-317b-4bfc-9dee-742d60ce68ed/url {"url": "https://privateemail.com/"},Normal,Benign,Benign,None
+2021-06-16:08:09:10,979 DEBUG    [connectionpool.py:396] http://127.0.0.1:47161 "POST /session/3f7448df-317b-4bfc-9dee-742d60ce68ed/url HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-16:08:09:10,985 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-16:08:09:10,987 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:47161/session/3f7448df-317b-4bfc-9dee-742d60ce68ed/element {"using": "css selector", "value": ".header__actions"},Normal,Benign,Benign,None
+2021-06-16:08:09:16,963 DEBUG    [connectionpool.py:396] http://127.0.0.1:47161 "POST /session/3f7448df-317b-4bfc-9dee-742d60ce68ed/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-16:08:09:16,966 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-16:08:09:21,714 DEBUG    [connectionpool.py:396] http://127.0.0.1:47161 "POST /session/3f7448df-317b-4bfc-9dee-742d60ce68ed/element/b74fa7a3-c095-4c0e-a0ec-17762a45386c/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-16:08:09:31,724 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:47161/session/3f7448df-317b-4bfc-9dee-742d60ce68ed/element {"using": "css selector", "value": "[id=\"txtMailbox\"]"},Normal,Benign,Benign,None
+2021-06-16:08:09:31,740 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:47161/session/3f7448df-317b-4bfc-9dee-742d60ce68ed/element/0887ca5e-f036-446a-828f-7cb7d989388d/value {"text": "mail112@thedapt.xyz", "value": ["m", "a", "i", "l", "1", "1", "2", "@", "t", "h", "e", "d", "a", "p", "t", ".", "x", "y", "z"], "id": "0887ca5e-f036-446a-828f-7cb7d989388d"},Normal,Benign,Benign,None
+2021-06-16:08:09:31,885 DEBUG    [connectionpool.py:396] http://127.0.0.1:47161 "POST /session/3f7448df-317b-4bfc-9dee-742d60ce68ed/element/0887ca5e-f036-446a-828f-7cb7d989388d/value HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-16:08:09:31,886 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:47161/session/3f7448df-317b-4bfc-9dee-742d60ce68ed/element {"using": "css selector", "value": "[id=\"txtPwd\"]"},Normal,Benign,Benign,None
+2021-06-16:08:09:31,933 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-16:08:09:32,62 DEBUG    [connectionpool.py:396] http://127.0.0.1:47161 "POST /session/3f7448df-317b-4bfc-9dee-742d60ce68ed/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-16:08:09:32,63 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-16:08:09:32,63 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:47161/session/3f7448df-317b-4bfc-9dee-742d60ce68ed/element/e5fc7f6a-c644-4195-abb6-712cc27f5bcc/click {"id": "e5fc7f6a-c644-4195-abb6-712cc27f5bcc"},Normal,Benign,Benign,None
+2021-06-16:08:09:52,394 INFO     [worker_check_mail.py:84] Successfully logged in the mail portal for mail112@thedapt.xyz,Normal,Benign,Benign,None
+2021-06-16:08:09:52,394 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:47161/session/3f7448df-317b-4bfc-9dee-742d60ce68ed/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-16:08:09:52,406 DEBUG    [connectionpool.py:396] http://127.0.0.1:47161 "POST /session/3f7448df-317b-4bfc-9dee-742d60ce68ed/element HTTP/1.1" 404 288,Normal,Benign,Benign,None
+2021-06-16:08:09:52,409 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-16:08:09:52,419 DEBUG    [connectionpool.py:396] http://127.0.0.1:47161 "POST /session/3f7448df-317b-4bfc-9dee-742d60ce68ed/element HTTP/1.1" 404 294,Normal,Benign,Benign,None
+2021-06-16:08:09:52,419 ERROR    [worker_check_mail.py:117] Mail check activity failed for mail112@thedapt.xyzdue to Message: Unable to locate element: .contact-picture,Normal,Benign,Benign,None
+2021-06-15:09:02:02,289 DEBUG    [connectionpool.py:208] Starting new HTTP connection (1): 127.0.0.1,Normal,Benign,Benign,None
+2021-06-15:09:03:05,826 DEBUG    [connectionpool.py:396] http://127.0.0.1:52207 "POST /session HTTP/1.1" 500 91,Normal,Benign,Benign,None
+2021-06-15:09:03:05,827 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-14:08:01:57,46 DEBUG    [connectionpool.py:208] Starting new HTTP connection (1): 127.0.0.1,Normal,Benign,Benign,None
+2021-06-14:08:03:14,288 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-11:08:06:28,832 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:46757/session {"capabilities": {"firstMatch": [{}], "alwaysMatch": {"browserName": "firefox", "acceptInsecureCerts": true}}, "desiredCapabilities": {"browserName": "firefox", "acceptInsecureCerts": true, "marionette": true}},Normal,Benign,Benign,None
+2021-06-11:08:06:28,833 DEBUG    [connectionpool.py:208] Starting new HTTP connection (1): 127.0.0.1,Normal,Benign,Benign,None
+2021-06-11:08:07:31,604 DEBUG    [connectionpool.py:396] http://127.0.0.1:46757 "POST /session HTTP/1.1" 500 91,Normal,Benign,Benign,None
+2021-06-11:08:07:31,629 ERROR    [worker_check_mail.py:117] Mail check activity failed for mail112@thedapt.xyzdue to Message: Connection refused (os error 111),Normal,Benign,Benign,None
+2021-06-09:13:34:54,814 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-09:13:35:10,922 DEBUG    [connectionpool.py:396] http://127.0.0.1:56851 "POST /session/f58ca1fc-30a3-4565-929f-d3a48e310e3d/url HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-09:13:35:10,925 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:56851/session/f58ca1fc-30a3-4565-929f-d3a48e310e3d/element {"using": "css selector", "value": ".header__actions"},Normal,Benign,Benign,None
+2021-06-09:13:35:11,11 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-09:13:35:11,12 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:56851/session/f58ca1fc-30a3-4565-929f-d3a48e310e3d/element {"using": "link text", "value": "Login"},Normal,Benign,Benign,None
+2021-06-09:13:35:12,663 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-09:13:35:13,836 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-09:13:35:23,853 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:56851/session/f58ca1fc-30a3-4565-929f-d3a48e310e3d/element/b1f27087-862d-4788-be19-e8b0a34a493f/value {"text": "mail112@thedapt.xyz", "value": ["m", "a", "i", "l", "1", "1", "2", "@", "t", "h", "e", "d", "a", "p", "t", ".", "x", "y", "z"], "id": "b1f27087-862d-4788-be19-e8b0a34a493f"},Normal,Benign,Benign,None
+2021-06-09:13:35:23,900 DEBUG    [connectionpool.py:396] http://127.0.0.1:56851 "POST /session/f58ca1fc-30a3-4565-929f-d3a48e310e3d/element/b1f27087-862d-4788-be19-e8b0a34a493f/value HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-09:13:35:23,900 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-09:13:35:23,900 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:56851/session/f58ca1fc-30a3-4565-929f-d3a48e310e3d/element {"using": "css selector", "value": "[id=\"txtPwd\"]"},Normal,Benign,Benign,None
+2021-06-09:13:35:23,919 DEBUG    [connectionpool.py:396] http://127.0.0.1:56851 "POST /session/f58ca1fc-30a3-4565-929f-d3a48e310e3d/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-09:13:35:23,950 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:56851/session/f58ca1fc-30a3-4565-929f-d3a48e310e3d/element {"using": "css selector", "value": "[name=\"submit\"]"},Normal,Benign,Benign,None
+2021-06-09:13:35:23,963 DEBUG    [connectionpool.py:396] http://127.0.0.1:56851 "POST /session/f58ca1fc-30a3-4565-929f-d3a48e310e3d/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-09:13:35:23,963 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-09:13:35:23,963 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:56851/session/f58ca1fc-30a3-4565-929f-d3a48e310e3d/element/ccb92414-6525-42b9-85e5-37278bbbf8ac/click {"id": "ccb92414-6525-42b9-85e5-37278bbbf8ac"},Normal,Benign,Benign,None
+2021-06-09:13:35:24,217 DEBUG    [connectionpool.py:396] http://127.0.0.1:56851 "POST /session/f58ca1fc-30a3-4565-929f-d3a48e310e3d/element/ccb92414-6525-42b9-85e5-37278bbbf8ac/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-09:13:35:44,232 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:56851/session/f58ca1fc-30a3-4565-929f-d3a48e310e3d/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-09:13:35:44,241 DEBUG    [connectionpool.py:396] http://127.0.0.1:56851 "POST /session/f58ca1fc-30a3-4565-929f-d3a48e310e3d/element HTTP/1.1" 404 288,Normal,Benign,Benign,None
+2021-06-09:13:35:44,246 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-09:13:35:44,246 ERROR    [worker_check_mail.py:117] Mail check activity failed for mail112@thedapt.xyzdue to Message: Unable to locate element: .contact-picture,Normal,Benign,Benign,None
+2021-06-07:08:05:23,598 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:33301/session {"capabilities": {"firstMatch": [{}], "alwaysMatch": {"browserName": "firefox", "acceptInsecureCerts": true}}, "desiredCapabilities": {"browserName": "firefox", "acceptInsecureCerts": true, "marionette": true}},Normal,Benign,Benign,None
+2021-06-07:08:05:55,760 DEBUG    [connectionpool.py:396] http://127.0.0.1:33301 "POST /session HTTP/1.1" 200 705,Normal,Benign,Benign,None
+2021-06-07:08:05:59,892 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-07:08:06:00,47 DEBUG    [connectionpool.py:396] http://127.0.0.1:33301 "POST /session/83b1458f-25fc-41ae-8c15-8bb724818ddd/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-07:08:06:00,48 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:33301/session/83b1458f-25fc-41ae-8c15-8bb724818ddd/element {"using": "link text", "value": "Login"},Normal,Benign,Benign,None
+2021-06-07:08:06:02,748 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-07:08:06:13,81 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:33301/session/83b1458f-25fc-41ae-8c15-8bb724818ddd/element {"using": "css selector", "value": "[id=\"txtMailbox\"]"},Normal,Benign,Benign,None
+2021-06-07:08:06:13,132 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-07:08:06:13,133 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:33301/session/83b1458f-25fc-41ae-8c15-8bb724818ddd/element {"using": "css selector", "value": "[id=\"txtPwd\"]"},Normal,Benign,Benign,None
+2021-06-07:08:06:13,151 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-07:08:06:13,151 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:33301/session/83b1458f-25fc-41ae-8c15-8bb724818ddd/element/fdcae3df-4604-471c-bbb2-ee94d66bf098/value {"text": "Cloud$erver", "value": ["C", "l", "o", "u", "d", "$", "e", "r", "v", "e", "r"], "id": "fdcae3df-4604-471c-bbb2-ee94d66bf098"},Normal,Benign,Benign,None
+2021-06-07:08:06:13,180 DEBUG    [connectionpool.py:396] http://127.0.0.1:33301 "POST /session/83b1458f-25fc-41ae-8c15-8bb724818ddd/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-07:08:06:33,449 INFO     [worker_check_mail.py:84] Successfully logged in the mail portal for mail112@thedapt.xyz,Normal,Benign,Benign,None
+2021-06-07:08:06:33,460 DEBUG    [connectionpool.py:396] http://127.0.0.1:33301 "POST /session/83b1458f-25fc-41ae-8c15-8bb724818ddd/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-07:08:06:33,461 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-07:08:06:33,461 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:33301/session/83b1458f-25fc-41ae-8c15-8bb724818ddd/element/a4b333da-9a9d-4945-91f6-7a2e578c2f1b/click {"id": "a4b333da-9a9d-4945-91f6-7a2e578c2f1b"},Normal,Benign,Benign,None
+2021-06-07:08:06:34,100 DEBUG    [connectionpool.py:396] http://127.0.0.1:33301 "POST /session/83b1458f-25fc-41ae-8c15-8bb724818ddd/element/a4b333da-9a9d-4945-91f6-7a2e578c2f1b/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-07:08:06:34,100 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-07:08:06:54,114 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:33301/session/83b1458f-25fc-41ae-8c15-8bb724818ddd/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-07:08:06:54,516 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-07:08:07:04,826 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-07:08:07:04,829 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:33301/session/83b1458f-25fc-41ae-8c15-8bb724818ddd/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-07:08:07:04,836 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-07:08:07:05,114 DEBUG    [connectionpool.py:396] http://127.0.0.1:33301 "POST /session/83b1458f-25fc-41ae-8c15-8bb724818ddd/element/910b9edc-547a-4cde-95ff-65feba9348a3/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-07:08:07:25,539 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-07:08:07:26,3 DEBUG    [connectionpool.py:396] http://127.0.0.1:33301 "POST /session/83b1458f-25fc-41ae-8c15-8bb724818ddd/element/b4387d1b-e669-4662-83d9-9dcedc2ac0fc/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-07:08:07:26,3 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-07:08:07:36,22 DEBUG    [connectionpool.py:396] http://127.0.0.1:33301 "POST /session/83b1458f-25fc-41ae-8c15-8bb724818ddd/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-07:08:07:36,293 DEBUG    [connectionpool.py:396] http://127.0.0.1:33301 "POST /session/83b1458f-25fc-41ae-8c15-8bb724818ddd/element/92f3b280-f803-45fd-9afa-135a535dc100/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-07:08:07:36,293 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-07:08:07:56,315 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:33301/session/83b1458f-25fc-41ae-8c15-8bb724818ddd/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-07:08:07:56,701 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-07:08:07:56,702 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:33301/session/83b1458f-25fc-41ae-8c15-8bb724818ddd/element/2ff001cb-ccfc-4d91-90a9-cec52f62cb4b/click {"id": "2ff001cb-ccfc-4d91-90a9-cec52f62cb4b"},Normal,Benign,Benign,None
+2021-06-07:08:07:57,240 DEBUG    [connectionpool.py:396] http://127.0.0.1:33301 "POST /session/83b1458f-25fc-41ae-8c15-8bb724818ddd/element/2ff001cb-ccfc-4d91-90a9-cec52f62cb4b/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-07:08:07:57,241 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-07:08:08:07,251 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-07:08:08:07,252 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:33301/session/83b1458f-25fc-41ae-8c15-8bb724818ddd/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-07:08:08:07,259 DEBUG    [connectionpool.py:396] http://127.0.0.1:33301 "POST /session/83b1458f-25fc-41ae-8c15-8bb724818ddd/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-07:08:08:27,973 DEBUG    [connectionpool.py:396] http://127.0.0.1:33301 "POST /session/83b1458f-25fc-41ae-8c15-8bb724818ddd/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-07:08:08:27,974 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-07:08:08:27,974 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:33301/session/83b1458f-25fc-41ae-8c15-8bb724818ddd/element/3ea9f5d2-5831-49a2-b6cf-1b443845b2f5/click {"id": "3ea9f5d2-5831-49a2-b6cf-1b443845b2f5"},Normal,Benign,Benign,None
+2021-06-07:08:08:28,341 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-07:08:08:38,353 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:33301/session/83b1458f-25fc-41ae-8c15-8bb724818ddd/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-07:08:08:38,362 DEBUG    [connectionpool.py:396] http://127.0.0.1:33301 "POST /session/83b1458f-25fc-41ae-8c15-8bb724818ddd/element HTTP/1.1" 404 288,Normal,Benign,Benign,None
+2021-06-07:08:08:38,363 WARNING  [worker_check_mail.py:103] No unread mails left for mail112@thedapt.xyz,Normal,Benign,Benign,None
+2021-06-07:08:08:38,369 DEBUG    [connectionpool.py:396] http://127.0.0.1:33301 "POST /session/83b1458f-25fc-41ae-8c15-8bb724818ddd/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-07:08:08:38,369 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-07:08:08:38,642 DEBUG    [connectionpool.py:396] http://127.0.0.1:33301 "POST /session/83b1458f-25fc-41ae-8c15-8bb724818ddd/element/04401ecf-a247-4325-8560-9c90ad156854/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-07:08:08:38,642 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-07:08:08:38,642 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:33301/session/83b1458f-25fc-41ae-8c15-8bb724818ddd/element {"using": "link text", "value": "Sign out"},Normal,Benign,Benign,None
+2021-06-07:08:08:38,897 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-07:08:08:39,180 INFO     [worker_check_mail.py:109] User (mail112@thedapt.xyz) Signed out of mail portal,Normal,Benign,Benign,None
+2021-06-07:08:08:50,274 DEBUG    [connectionpool.py:396] http://127.0.0.1:33301 "DELETE /session/83b1458f-25fc-41ae-8c15-8bb724818ddd HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-07:08:08:50,274 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-07:08:08:50,275 INFO     [worker_check_mail.py:114] Browser has been closed,Normal,Benign,Benign,None
+2021-06-04:15:16:20,4 DEBUG    [connectionpool.py:208] Starting new HTTP connection (1): 127.0.0.1,Normal,Benign,Benign,None
+2021-06-04:15:16:32,309 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-04:15:16:32,310 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element {"using": "link text", "value": "Login"},Normal,Benign,Benign,None
+2021-06-04:15:16:33,267 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element/2bb9f92d-986f-4df7-b80e-157214c2aaa1/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-04:15:16:43,277 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-04:15:16:43,278 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:16:43,278 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element/8c75985a-3481-4ef4-bde5-41db5aad6a68/value {"text": "mail112@thedapt.xyz", "value": ["m", "a", "i", "l", "1", "1", "2", "@", "t", "h", "e", "d", "a", "p", "t", ".", "x", "y", "z"], "id": "8c75985a-3481-4ef4-bde5-41db5aad6a68"},Normal,Benign,Benign,None
+2021-06-04:15:16:43,331 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element {"using": "css selector", "value": "[id=\"txtPwd\"]"},Normal,Benign,Benign,None
+2021-06-04:15:16:43,349 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-04:15:16:43,350 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element/6b77e096-fd70-4373-b7c8-cffc21c37275/value {"text": "Cloud$erver", "value": ["C", "l", "o", "u", "d", "$", "e", "r", "v", "e", "r"], "id": "6b77e096-fd70-4373-b7c8-cffc21c37275"},Normal,Benign,Benign,None
+2021-06-04:15:16:43,371 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:16:43,371 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element {"using": "css selector", "value": "[name=\"submit\"]"},Normal,Benign,Benign,None
+2021-06-04:15:16:43,385 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-04:15:17:03,649 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-04:15:17:04,345 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element/d1c83dde-b2c9-46d4-a951-a1ff9999aff5/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-04:15:17:24,781 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-04:15:17:24,782 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:17:24,782 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element/e811a033-0bac-4053-98a0-7573c89f244e/click {"id": "e811a033-0bac-4053-98a0-7573c89f244e"},Normal,Benign,Benign,None
+2021-06-04:15:17:25,100 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element/e811a033-0bac-4053-98a0-7573c89f244e/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-04:15:17:25,101 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:17:35,113 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-04:15:17:35,120 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-04:15:17:35,120 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element/b7321d62-e320-4cba-81f6-6ac939737e58/click {"id": "b7321d62-e320-4cba-81f6-6ac939737e58"},Normal,Benign,Benign,None
+2021-06-04:15:17:35,398 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element/b7321d62-e320-4cba-81f6-6ac939737e58/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-04:15:17:55,418 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-04:15:17:55,811 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-04:15:17:55,812 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:18:06,356 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-04:15:18:06,357 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-04:15:18:06,363 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-04:15:18:06,363 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element/ebc50307-f659-4c38-aab6-ec14587d0c29/click {"id": "ebc50307-f659-4c38-aab6-ec14587d0c29"},Normal,Benign,Benign,None
+2021-06-04:15:18:06,641 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element/ebc50307-f659-4c38-aab6-ec14587d0c29/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-04:15:18:06,642 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:18:26,662 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-04:15:18:27,19 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-04:15:18:27,20 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element/ba146ffd-3e9a-4fe0-9ab8-8cd5b0050819/click {"id": "ba146ffd-3e9a-4fe0-9ab8-8cd5b0050819"},Normal,Benign,Benign,None
+2021-06-04:15:18:27,534 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element/ba146ffd-3e9a-4fe0-9ab8-8cd5b0050819/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-04:15:18:27,535 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:18:37,543 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-04:15:18:37,548 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:18:37,548 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element/b0658a21-6d13-4701-bcfa-207cdaf69453/click {"id": "b0658a21-6d13-4701-bcfa-207cdaf69453"},Normal,Benign,Benign,None
+2021-06-04:15:18:37,824 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:18:58,245 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-04:15:18:58,246 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element/e1d85b94-59f9-4e3f-bccc-774297e66e97/click {"id": "e1d85b94-59f9-4e3f-bccc-774297e66e97"},Normal,Benign,Benign,None
+2021-06-04:15:18:58,789 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element/e1d85b94-59f9-4e3f-bccc-774297e66e97/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-04:15:19:08,813 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-04:15:19:08,813 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:19:08,814 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element/195968c4-7126-4986-9ca3-6e45ac6b56af/click {"id": "195968c4-7126-4986-9ca3-6e45ac6b56af"},Normal,Benign,Benign,None
+2021-06-04:15:19:09,98 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element/195968c4-7126-4986-9ca3-6e45ac6b56af/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-04:15:19:29,489 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:19:40,36 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-04:15:19:40,37 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:19:40,37 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element/e2981602-0fe1-41f1-998e-18972609523d/click {"id": "e2981602-0fe1-41f1-998e-18972609523d"},Normal,Benign,Benign,None
+2021-06-04:15:19:40,322 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:20:00,326 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-04:15:20:00,736 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-04:15:20:01,246 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element/eacfc825-ab71-4d56-b2ab-c1ec8de0f002/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-04:15:20:11,268 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:20:11,546 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:20:31,558 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-04:15:20:31,962 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:20:31,963 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element/2fd6da9d-b76a-4d10-9e8f-3cf0be824e36/click {"id": "2fd6da9d-b76a-4d10-9e8f-3cf0be824e36"},Normal,Benign,Benign,None
+2021-06-04:15:20:42,543 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-04:15:20:42,552 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:20:42,837 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element/986c9e8d-47c7-4abc-b581-9639a72e113c/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-04:15:21:03,266 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:21:03,266 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element/6859789e-69e1-4b6a-a1d8-5b867136d598/click {"id": "6859789e-69e1-4b6a-a1d8-5b867136d598"},Normal,Benign,Benign,None
+2021-06-04:15:21:03,822 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element/6859789e-69e1-4b6a-a1d8-5b867136d598/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-04:15:21:13,840 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-04:15:21:13,843 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-04:15:21:13,855 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-04:15:21:34,507 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element/36dd3f2b-3904-401c-92e7-7952b79a72c3/click {"id": "36dd3f2b-3904-401c-92e7-7952b79a72c3"},Normal,Benign,Benign,None
+2021-06-04:15:21:35,7 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:21:45,17 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-04:15:21:45,30 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:21:45,306 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element/99bd9c73-3f94-46b5-b8dc-732207078042/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-04:15:22:05,311 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-04:15:22:06,323 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element/239257d3-0d72-45f5-85b3-6abefd64529e/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-04:15:22:06,323 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:22:16,338 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-04:15:22:16,637 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element/e9b048e1-5ca5-4343-838e-40bfd7b5d38f/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-04:15:22:16,638 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:22:37,110 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-04:15:22:37,110 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:22:37,615 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element/4a6a85d8-9152-4228-9e8d-3ca326c6b32f/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-04:15:22:37,615 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:22:47,625 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-04:15:22:47,627 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-04:15:22:47,641 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:22:47,945 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:23:07,965 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-04:15:23:08,368 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-04:15:23:08,916 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:23:18,918 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-04:15:23:18,921 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-04:15:23:19,218 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:23:39,238 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-04:15:23:39,663 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-04:15:23:50,314 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-04:15:23:50,316 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-04:15:23:50,324 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:23:50,324 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element/bb2f8492-7003-475a-973b-1298ea974e5b/click {"id": "bb2f8492-7003-475a-973b-1298ea974e5b"},Normal,Benign,Benign,None
+2021-06-04:15:23:50,594 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:24:10,615 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-04:15:24:11,48 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-04:15:24:11,49 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:24:11,673 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element/67052890-ab8c-40bf-a1cb-0a005c85b65a/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-04:15:24:11,674 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:24:21,692 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element/3f751808-130a-494e-a0bd-fa57221f202d/click {"id": "3f751808-130a-494e-a0bd-fa57221f202d"},Normal,Benign,Benign,None
+2021-06-04:15:24:21,983 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:24:42,412 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-04:15:24:52,999 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-04:15:24:53,7 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element/ee5c4220-bb59-4548-9f91-52df20625e2c/click {"id": "ee5c4220-bb59-4548-9f91-52df20625e2c"},Normal,Benign,Benign,None
+2021-06-04:15:24:53,289 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element/ee5c4220-bb59-4548-9f91-52df20625e2c/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-04:15:24:53,289 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:25:14,290 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element/289630ae-d37a-4e6b-a7fc-6976e5742b8d/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-04:15:25:14,291 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:25:24,302 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-04:15:25:24,308 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-04:15:25:24,308 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:25:24,587 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:25:44,599 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-04:15:25:45,1 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-04:15:25:45,2 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:25:45,2 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element/0ca010a8-51df-4306-a9f0-a5ff9d313126/click {"id": "0ca010a8-51df-4306-a9f0-a5ff9d313126"},Normal,Benign,Benign,None
+2021-06-04:15:25:45,556 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:25:55,576 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-04:15:25:55,862 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element/6a582e8a-f186-4e7a-933d-c4838b487756/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-04:15:26:15,880 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-04:15:26:16,317 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:26:16,317 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element/429c433b-bb5c-4bde-b7c4-47c66a62afca/click {"id": "429c433b-bb5c-4bde-b7c4-47c66a62afca"},Normal,Benign,Benign,None
+2021-06-04:15:26:26,873 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-04:15:26:26,883 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element/bcc7bc8d-a081-4277-8783-e26813f9b9fb/click {"id": "bcc7bc8d-a081-4277-8783-e26813f9b9fb"},Normal,Benign,Benign,None
+2021-06-04:15:26:27,172 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element/bcc7bc8d-a081-4277-8783-e26813f9b9fb/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-04:15:26:47,174 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-04:15:26:47,563 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:26:48,152 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:26:58,173 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:26:58,447 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element/a3cbc135-7054-4fd2-8ff3-7c03fc4cb179/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-04:15:26:58,448 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:27:19,361 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:27:19,974 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:27:29,985 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-04:15:27:29,986 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-04:15:27:29,992 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-04:15:27:30,277 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:27:50,723 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element/b6c434f6-7562-47a6-83c8-3494a9df78a2/click {"id": "b6c434f6-7562-47a6-83c8-3494a9df78a2"},Normal,Benign,Benign,None
+2021-06-04:15:28:01,551 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:28:21,572 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-04:15:28:21,964 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-04:15:28:21,965 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element/9722a3f0-04f8-4267-ab59-bb2ada201ce8/click {"id": "9722a3f0-04f8-4267-ab59-bb2ada201ce8"},Normal,Benign,Benign,None
+2021-06-04:15:28:22,518 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element/9722a3f0-04f8-4267-ab59-bb2ada201ce8/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-04:15:28:22,519 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:28:32,523 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-04:15:28:32,530 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:28:32,530 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element/13b1c306-e0ec-4d75-94bd-f7cdbaed94c2/click {"id": "13b1c306-e0ec-4d75-94bd-f7cdbaed94c2"},Normal,Benign,Benign,None
+2021-06-04:15:28:52,823 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-04:15:28:53,228 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-04:15:28:53,229 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:29:03,757 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-04:15:29:03,765 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-04:15:29:03,766 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:29:24,38 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-04:15:29:24,417 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element/7fe6f074-d587-44f2-ace9-cdbb3c7fa3ac/click {"id": "7fe6f074-d587-44f2-ace9-cdbb3c7fa3ac"},Normal,Benign,Benign,None
+2021-06-04:15:29:24,969 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element/7fe6f074-d587-44f2-ace9-cdbb3c7fa3ac/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-04:15:29:34,980 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-04:15:29:34,983 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-04:15:29:34,991 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-04:15:29:34,991 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:29:34,992 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element/a31d2309-1e70-4231-b921-be35ee38e638/click {"id": "a31d2309-1e70-4231-b921-be35ee38e638"},Normal,Benign,Benign,None
+2021-06-04:15:29:55,294 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-04:15:29:55,735 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element/80c2e3d3-b107-4ee3-875f-d406fbc0705d/click {"id": "80c2e3d3-b107-4ee3-875f-d406fbc0705d"},Normal,Benign,Benign,None
+2021-06-04:15:30:06,300 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-04:15:30:06,308 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-04:15:30:06,308 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:30:06,308 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element/d536f9d9-73eb-443b-af5a-64d696c95832/click {"id": "d536f9d9-73eb-443b-af5a-64d696c95832"},Normal,Benign,Benign,None
+2021-06-04:15:30:26,598 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-04:15:30:26,985 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-04:15:30:26,986 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element/9f041b85-75ec-43d5-aeb6-9d7dc1aaabc4/click {"id": "9f041b85-75ec-43d5-aeb6-9d7dc1aaabc4"},Normal,Benign,Benign,None
+2021-06-04:15:30:27,337 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:30:37,358 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element HTTP/1.1" 404 288,Normal,Benign,Benign,None
+2021-06-04:15:30:37,360 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element {"using": "css selector", "value": ".contact-picture"},Normal,Benign,Benign,None
+2021-06-04:15:30:37,367 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-04:15:30:37,367 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:30:37,368 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:45275/session/77db850c-fca9-4c83-be8b-c70230d7f543/element/940380ee-6e8e-4444-86d2-bf0af362753f/click {"id": "940380ee-6e8e-4444-86d2-bf0af362753f"},Normal,Benign,Benign,None
+2021-06-04:15:30:37,664 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:30:37,945 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:30:38,227 DEBUG    [connectionpool.py:396] http://127.0.0.1:45275 "POST /session/77db850c-fca9-4c83-be8b-c70230d7f543/element/3235c32f-07c0-46ae-8e0b-4e3662920607/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-04:15:30:38,228 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-03:08:06:08,316 DEBUG    [connectionpool.py:396] http://127.0.0.1:36783 "POST /session HTTP/1.1" 200 704,Normal,Benign,Benign,None
+2021-06-03:08:06:10,408 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-03:08:06:10,414 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:36783/session/d95d9114-e964-47b5-bc0d-20376f3b4813/element {"using": "css selector", "value": ".header__actions"},Normal,Benign,Benign,None
+2021-06-03:08:06:10,531 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-03:08:06:10,652 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-03:08:06:10,652 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:36783/session/d95d9114-e964-47b5-bc0d-20376f3b4813/element/a55e3896-507c-4ba1-8f4c-d047339c8dd4/click {"id": "a55e3896-507c-4ba1-8f4c-d047339c8dd4"},Normal,Benign,Benign,None
+2021-06-03:08:06:21,45 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:36783/session/d95d9114-e964-47b5-bc0d-20376f3b4813/element {"using": "css selector", "value": "[id=\"txtMailbox\"]"},Normal,Benign,Benign,None
+2021-06-03:08:06:21,103 DEBUG    [connectionpool.py:396] http://127.0.0.1:36783 "POST /session/d95d9114-e964-47b5-bc0d-20376f3b4813/element/92c0e455-6316-45fb-8371-8c1dac318497/value HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-03:08:06:21,125 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:36783/session/d95d9114-e964-47b5-bc0d-20376f3b4813/element/77c7f7b1-f2db-49db-8ffa-a66a0d4d4793/value {"text": "Cloud$erver", "value": ["C", "l", "o", "u", "d", "$", "e", "r", "v", "e", "r"], "id": "77c7f7b1-f2db-49db-8ffa-a66a0d4d4793"},Normal,Benign,Benign,None
+2021-06-03:08:06:21,158 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:36783/session/d95d9114-e964-47b5-bc0d-20376f3b4813/element {"using": "css selector", "value": "[name=\"submit\"]"},Normal,Benign,Benign,None
+2021-06-03:08:06:21,168 DEBUG    [connectionpool.py:396] http://127.0.0.1:36783 "POST /session/d95d9114-e964-47b5-bc0d-20376f3b4813/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-03:08:06:21,169 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:36783/session/d95d9114-e964-47b5-bc0d-20376f3b4813/element/ef9df174-9a6f-43e3-aa20-57d99e46c1a4/click {"id": "ef9df174-9a6f-43e3-aa20-57d99e46c1a4"},Normal,Benign,Benign,None
+2021-06-03:08:06:21,452 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-03:08:06:41,457 INFO     [worker_check_mail.py:84] Successfully logged in the mail portal for mail112@thedapt.xyz,Normal,Benign,Benign,None
+2021-06-03:08:06:41,459 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:36783/session/d95d9114-e964-47b5-bc0d-20376f3b4813/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-03:08:06:41,468 WARNING  [worker_check_mail.py:103] No unread mails left for mail112@thedapt.xyz,Normal,Benign,Benign,None
+2021-06-03:08:06:41,469 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:36783/session/d95d9114-e964-47b5-bc0d-20376f3b4813/element {"using": "css selector", "value": ".contact-picture"},Normal,Benign,Benign,None
+2021-06-03:08:06:41,473 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-03:08:06:41,748 DEBUG    [connectionpool.py:396] http://127.0.0.1:36783 "POST /session/d95d9114-e964-47b5-bc0d-20376f3b4813/element/c50402c7-8125-4eaf-83a3-5c53bfccebbd/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-03:08:06:41,749 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-03:08:06:41,749 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:36783/session/d95d9114-e964-47b5-bc0d-20376f3b4813/element {"using": "link text", "value": "Sign out"},Normal,Benign,Benign,None
+2021-06-03:08:06:42,25 DEBUG    [connectionpool.py:396] http://127.0.0.1:36783 "POST /session/d95d9114-e964-47b5-bc0d-20376f3b4813/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-03:08:06:42,26 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-03:08:06:42,293 DEBUG    [connectionpool.py:396] http://127.0.0.1:36783 "POST /session/d95d9114-e964-47b5-bc0d-20376f3b4813/element/33b43236-89be-4bac-a519-765e5315634a/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-03:08:06:42,294 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-03:08:06:42,294 INFO     [worker_check_mail.py:109] User (mail112@thedapt.xyz) Signed out of mail portal,Normal,Benign,Benign,None
+2021-06-03:08:06:52,305 DEBUG    [remote_connection.py:388] DELETE http://127.0.0.1:36783/session/d95d9114-e964-47b5-bc0d-20376f3b4813 {},Normal,Benign,Benign,None
+2021-06-03:08:06:54,404 DEBUG    [connectionpool.py:396] http://127.0.0.1:36783 "DELETE /session/d95d9114-e964-47b5-bc0d-20376f3b4813 HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-03:08:06:54,405 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:07:09,402 DEBUG    [connectionpool.py:208] Starting new HTTP connection (1): 127.0.0.1,Normal,Benign,Benign,None
+2021-06-02:08:07:20,855 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session HTTP/1.1" 200 705,Normal,Benign,Benign,None
+2021-06-02:08:07:20,857 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/url {"url": "https://privateemail.com/"},Normal,Benign,Benign,None
+2021-06-02:08:07:23,795 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:07:23,888 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:07:23,940 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/b407ab0e-cf0a-4bce-aa6b-b71b0fffac26/click {"id": "b407ab0e-cf0a-4bce-aa6b-b71b0fffac26"},Normal,Benign,Benign,None
+2021-06-02:08:07:24,274 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:07:34,278 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": "[id=\"txtMailbox\"]"},Normal,Benign,Benign,None
+2021-06-02:08:07:34,288 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:07:34,289 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/62259d9d-4698-4031-9ceb-bb019d782c22/value {"text": "mail112@thedapt.xyz", "value": ["m", "a", "i", "l", "1", "1", "2", "@", "t", "h", "e", "d", "a", "p", "t", ".", "x", "y", "z"], "id": "62259d9d-4698-4031-9ceb-bb019d782c22"},Normal,Benign,Benign,None
+2021-06-02:08:07:34,337 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/62259d9d-4698-4031-9ceb-bb019d782c22/value HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:07:34,337 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": "[id=\"txtPwd\"]"},Normal,Benign,Benign,None
+2021-06-02:08:07:34,349 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:07:34,379 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/202f58fb-5da1-44d6-8931-2fb2c04226f9/value HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:07:34,380 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:07:34,380 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": "[name=\"submit\"]"},Normal,Benign,Benign,None
+2021-06-02:08:07:34,390 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/8bea2ac2-d244-4cb8-b0f7-a906f237d26b/click {"id": "8bea2ac2-d244-4cb8-b0f7-a906f237d26b"},Normal,Benign,Benign,None
+2021-06-02:08:07:34,657 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/8bea2ac2-d244-4cb8-b0f7-a906f237d26b/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:07:54,675 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:07:54,684 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:08:15,768 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:08:15,769 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/b2e775c7-4983-4e8a-99b6-4f8f477d581b/click {"id": "b2e775c7-4983-4e8a-99b6-4f8f477d581b"},Normal,Benign,Benign,None
+2021-06-02:08:08:16,51 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/b2e775c7-4983-4e8a-99b6-4f8f477d581b/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:08:16,52 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:08:26,62 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-02:08:08:26,64 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:08:26,72 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/32b97162-4306-4114-97d1-2e132b5beb01/click {"id": "32b97162-4306-4114-97d1-2e132b5beb01"},Normal,Benign,Benign,None
+2021-06-02:08:08:46,807 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:08:46,808 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/f204021c-6ad7-4259-b4e0-88b1eb14084d/click {"id": "f204021c-6ad7-4259-b4e0-88b1eb14084d"},Normal,Benign,Benign,None
+2021-06-02:08:08:57,388 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:08:57,668 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:09:17,680 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-02:08:09:18,63 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:09:18,64 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:09:18,588 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:09:28,603 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:09:28,608 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:09:28,608 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/1d8f2985-ad69-4426-a7a2-9c0a3c35a295/click {"id": "1d8f2985-ad69-4426-a7a2-9c0a3c35a295"},Normal,Benign,Benign,None
+2021-06-02:08:09:28,885 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:09:48,905 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-02:08:09:49,312 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:09:49,856 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:09:59,868 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:10:00,156 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:10:20,533 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:10:20,534 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/c4c0123e-2a22-4d6a-8f65-366766bf34a6/click {"id": "c4c0123e-2a22-4d6a-8f65-366766bf34a6"},Normal,Benign,Benign,None
+2021-06-02:08:10:21,86 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/c4c0123e-2a22-4d6a-8f65-366766bf34a6/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:10:31,97 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-02:08:10:31,99 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:10:31,107 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:10:31,393 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/803812f0-010d-449f-ac25-b1f03ec74d63/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:10:31,393 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:10:51,795 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:10:52,332 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/3751082a-f6f9-4665-8909-97761e2eeca5/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:11:02,343 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:11:02,348 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:11:02,349 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:11:23,5 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:11:23,556 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/5afdc65d-0324-43c5-83fc-5aea7fd5f303/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:11:33,567 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-02:08:11:33,577 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:11:33,858 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:11:54,513 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/5b21bee6-25a3-4478-b519-ce1bed23f4e2/click {"id": "5b21bee6-25a3-4478-b519-ce1bed23f4e2"},Normal,Benign,Benign,None
+2021-06-02:08:11:55,59 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/5b21bee6-25a3-4478-b519-ce1bed23f4e2/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:12:05,70 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-02:08:12:05,71 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:12:05,76 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:12:25,367 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-02:08:12:25,765 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:12:25,765 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/4cc6d5e9-4aa1-4f20-9e1e-35b7003d6c75/click {"id": "4cc6d5e9-4aa1-4f20-9e1e-35b7003d6c75"},Normal,Benign,Benign,None
+2021-06-02:08:12:26,350 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:12:36,354 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:12:36,360 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:12:36,360 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:12:36,360 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/a68a412a-5ec9-42f5-bb8f-fe8607611b60/click {"id": "a68a412a-5ec9-42f5-bb8f-fe8607611b60"},Normal,Benign,Benign,None
+2021-06-02:08:12:57,691 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/c13f30a8-0cba-4d35-b1cb-728b3217dfdd/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:13:07,702 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-02:08:13:07,710 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:13:07,990 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:13:28,430 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/2dfb3535-6d2a-4794-b22a-c836bd28f49b/click {"id": "2dfb3535-6d2a-4794-b22a-c836bd28f49b"},Normal,Benign,Benign,None
+2021-06-02:08:13:29,21 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/2dfb3535-6d2a-4794-b22a-c836bd28f49b/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:13:39,41 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/147970f0-614b-48f7-b101-1070348a8e5a/click {"id": "147970f0-614b-48f7-b101-1070348a8e5a"},Normal,Benign,Benign,None
+2021-06-02:08:13:59,743 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:14:00,356 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/12107912-c068-40ef-8481-4079f8cee8f2/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:14:00,358 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:14:10,379 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:14:10,380 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/3fe0dc8c-828c-4c5e-8d37-5440065a9322/click {"id": "3fe0dc8c-828c-4c5e-8d37-5440065a9322"},Normal,Benign,Benign,None
+2021-06-02:08:14:30,673 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-02:08:14:31,31 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:14:31,32 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:14:31,32 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/f6fcee1d-0cca-4e36-b214-476ef8da7c6a/click {"id": "f6fcee1d-0cca-4e36-b214-476ef8da7c6a"},Normal,Benign,Benign,None
+2021-06-02:08:14:31,574 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:14:41,587 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:14:41,598 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/9e694c4d-9f67-41de-b48f-f2649bb9c681/click {"id": "9e694c4d-9f67-41de-b48f-f2649bb9c681"},Normal,Benign,Benign,None
+2021-06-02:08:14:41,883 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:15:02,309 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:15:12,886 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-02:08:15:12,887 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:15:12,892 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/acdebb16-67ac-4e46-a9b9-5e6d1cac0845/click {"id": "acdebb16-67ac-4e46-a9b9-5e6d1cac0845"},Normal,Benign,Benign,None
+2021-06-02:08:15:13,172 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:15:44,187 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-02:08:15:44,484 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/bed5e10d-c3f3-410e-9fcc-d7255f0ff86a/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:16:04,899 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:16:04,900 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:16:15,462 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-02:08:16:15,744 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/f91d87ae-777f-45cb-ac2d-797451be8a65/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:16:15,744 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:16:36,120 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:16:36,687 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:16:46,698 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-02:08:16:46,709 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:16:46,710 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:16:46,990 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:17:07,11 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-02:08:17:07,434 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:17:07,435 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/2507b8a6-f4d2-4e62-8e71-9ef4524b69b4/click {"id": "2507b8a6-f4d2-4e62-8e71-9ef4524b69b4"},Normal,Benign,Benign,None
+2021-06-02:08:17:18,41 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-02:08:17:18,43 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:17:38,710 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:17:39,259 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:17:49,272 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:17:49,567 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:18:09,586 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-02:08:18:10,539 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/5472b8a4-b3d3-4092-9c06-d62afd713b81/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:18:20,550 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:18:20,556 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:18:20,556 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/ad80b213-82bf-439e-a889-842c742e865d/click {"id": "ad80b213-82bf-439e-a889-842c742e865d"},Normal,Benign,Benign,None
+2021-06-02:08:18:20,843 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/ad80b213-82bf-439e-a889-842c742e865d/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:18:20,843 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:18:41,265 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:18:41,266 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:18:41,266 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/785db7d9-c9c0-4d9b-aeb9-a98bfc4f5050/click {"id": "785db7d9-c9c0-4d9b-aeb9-a98bfc4f5050"},Normal,Benign,Benign,None
+2021-06-02:08:18:51,850 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:18:51,857 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:18:51,858 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:18:51,858 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/9a411a16-5995-411e-8203-1fb2c64ab618/click {"id": "9a411a16-5995-411e-8203-1fb2c64ab618"},Normal,Benign,Benign,None
+2021-06-02:08:18:52,138 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/9a411a16-5995-411e-8203-1fb2c64ab618/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:18:52,138 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:19:12,575 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:19:13,128 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/d9251cde-36fc-4dc5-be7c-40cd62816339/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:19:13,128 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:19:23,138 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-02:08:19:23,139 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:19:23,144 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:19:23,144 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:19:23,418 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:19:43,430 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-02:08:19:43,795 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/316011f8-2572-4967-bb17-83623491d72e/click {"id": "316011f8-2572-4967-bb17-83623491d72e"},Normal,Benign,Benign,None
+2021-06-02:08:19:54,349 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-02:08:19:54,352 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:19:54,370 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:19:54,371 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:19:54,371 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/a30d048d-1173-4885-b6da-792e0c0ce9f4/click {"id": "a30d048d-1173-4885-b6da-792e0c0ce9f4"},Normal,Benign,Benign,None
+2021-06-02:08:19:54,657 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:20:14,673 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-02:08:20:15,32 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:20:15,32 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/163dcdce-faa9-426b-859a-8f28ea90a086/click {"id": "163dcdce-faa9-426b-859a-8f28ea90a086"},Normal,Benign,Benign,None
+2021-06-02:08:20:15,551 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:20:45,869 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-02:08:20:46,267 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:20:46,268 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:20:46,787 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/b7179eb0-b94d-4377-a135-87ce92c7e783/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:20:46,787 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:20:56,798 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-02:08:20:56,800 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:20:56,808 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:20:56,809 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/30f1b8bf-58d6-4988-8abe-14153508bba5/click {"id": "30f1b8bf-58d6-4988-8abe-14153508bba5"},Normal,Benign,Benign,None
+2021-06-02:08:20:57,104 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/30f1b8bf-58d6-4988-8abe-14153508bba5/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:21:17,125 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-02:08:21:18,60 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/a4025f4b-69ec-40f0-a542-d199b9bc261b/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:21:28,72 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:21:48,787 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:21:48,787 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:21:49,332 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/0d6fa4f6-a4c9-4d85-b87e-1e3acbddb9ba/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:22:19,653 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-02:08:22:20,9 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:22:20,10 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/ead55eeb-3a9a-4dc2-bd0e-e1d480dde010/click {"id": "ead55eeb-3a9a-4dc2-bd0e-e1d480dde010"},Normal,Benign,Benign,None
+2021-06-02:08:22:20,566 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:22:30,576 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-02:08:22:30,583 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:22:30,583 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/5cc09d1a-cc77-4fc8-a09b-d7825e48b0c6/click {"id": "5cc09d1a-cc77-4fc8-a09b-d7825e48b0c6"},Normal,Benign,Benign,None
+2021-06-02:08:22:50,868 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-02:08:22:51,396 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:22:51,397 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:22:51,960 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:23:01,981 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:23:01,982 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:23:01,982 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/dca0c5c4-2037-4b7c-a9c4-c7abdef55ca9/click {"id": "dca0c5c4-2037-4b7c-a9c4-c7abdef55ca9"},Normal,Benign,Benign,None
+2021-06-02:08:23:02,290 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/dca0c5c4-2037-4b7c-a9c4-c7abdef55ca9/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:23:02,291 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:23:22,760 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:23:22,761 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/f80cd81d-1d92-4106-a9e5-a72d936aa064/click {"id": "f80cd81d-1d92-4106-a9e5-a72d936aa064"},Normal,Benign,Benign,None
+2021-06-02:08:23:23,368 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/f80cd81d-1d92-4106-a9e5-a72d936aa064/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:23:23,373 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:23:33,382 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-02:08:23:33,383 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:23:33,388 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:23:54,114 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/e8bd3456-3a0e-4543-b6d3-8fe6acd6e521/click {"id": "e8bd3456-3a0e-4543-b6d3-8fe6acd6e521"},Normal,Benign,Benign,None
+2021-06-02:08:24:04,734 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-02:08:24:05,24 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/ea3d962a-09d1-4fcc-ae20-031f74057658/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:24:05,24 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:24:25,459 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:24:26,38 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:24:36,42 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:24:36,49 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:24:36,50 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/f95893c3-df45-4d2a-85bf-5b9c098c0605/click {"id": "f95893c3-df45-4d2a-85bf-5b9c098c0605"},Normal,Benign,Benign,None
+2021-06-02:08:24:36,328 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:24:56,349 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-02:08:24:56,762 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:25:07,309 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-02:08:25:07,312 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:25:07,614 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/f218c13e-1edd-4e26-8160-55c407092638/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:25:28,0 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:25:28,549 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/ca904030-7e9c-4631-b95b-bdd589f81a3b/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:25:28,550 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:25:38,567 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/2e9f8651-d8bb-4ebb-aad5-2e0d139738b1/click {"id": "2e9f8651-d8bb-4ebb-aad5-2e0d139738b1"},Normal,Benign,Benign,None
+2021-06-02:08:25:59,309 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:25:59,310 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:25:59,311 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/51e2e56c-5158-4da3-9193-33a4b1ad15ab/click {"id": "51e2e56c-5158-4da3-9193-33a4b1ad15ab"},Normal,Benign,Benign,None
+2021-06-02:08:25:59,860 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/51e2e56c-5158-4da3-9193-33a4b1ad15ab/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:26:09,872 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-02:08:26:09,874 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:26:09,882 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/9f21ba6a-e888-476a-b583-474cace49b60/click {"id": "9f21ba6a-e888-476a-b583-474cace49b60"},Normal,Benign,Benign,None
+2021-06-02:08:26:10,164 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/9f21ba6a-e888-476a-b583-474cace49b60/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:26:30,185 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-02:08:26:30,550 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/fef07722-3b6a-408e-9add-959ad39948a1/click {"id": "fef07722-3b6a-408e-9add-959ad39948a1"},Normal,Benign,Benign,None
+2021-06-02:08:26:31,83 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/fef07722-3b6a-408e-9add-959ad39948a1/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:26:31,84 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:26:41,94 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-02:08:26:41,105 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:26:41,106 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:26:41,386 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/d3de6951-fbec-465d-9187-16587aadf649/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:26:41,386 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:27:01,407 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-02:08:27:02,325 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:27:12,333 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:27:12,339 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:27:12,340 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:27:12,617 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/05b98ffc-f2ff-4e18-bf81-9b59571c80b3/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:27:12,618 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:27:32,632 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-02:08:27:33,4 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:27:43,560 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:27:43,850 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/de62b960-6865-4537-b606-dec437d8275f/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:27:43,850 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:28:03,865 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-02:08:28:04,314 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:28:04,868 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/34f6b580-e168-4964-8598-5336b5033bbb/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:28:04,873 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:28:14,890 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/b7b6a809-34ea-485b-a4e3-1e80b1fe60d2/click {"id": "b7b6a809-34ea-485b-a4e3-1e80b1fe60d2"},Normal,Benign,Benign,None
+2021-06-02:08:28:15,170 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/b7b6a809-34ea-485b-a4e3-1e80b1fe60d2/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:28:35,174 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-02:08:28:35,533 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:28:35,534 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/11395224-c3b8-41b0-9a5b-a7ef179688e7/click {"id": "11395224-c3b8-41b0-9a5b-a7ef179688e7"},Normal,Benign,Benign,None
+2021-06-02:08:28:46,87 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-02:08:28:46,95 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/214c53d3-5ec6-44dd-b107-8513dc1da12e/click {"id": "214c53d3-5ec6-44dd-b107-8513dc1da12e"},Normal,Benign,Benign,None
+2021-06-02:08:29:06,806 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:29:07,367 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/e532c4b2-57c5-41e6-9d0e-7d97c8e4d797/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:29:07,371 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:29:17,382 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-02:08:29:17,383 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:29:17,388 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:29:17,389 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/f968fc63-182b-4b01-af2b-18b837b8894f/click {"id": "f968fc63-182b-4b01-af2b-18b837b8894f"},Normal,Benign,Benign,None
+2021-06-02:08:29:17,666 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/f968fc63-182b-4b01-af2b-18b837b8894f/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:29:38,650 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/0afe0289-d60c-4070-ba66-67af1191e94c/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:29:38,651 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:29:48,664 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:29:48,950 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/b9ff7879-87fa-4e30-a0d0-42094c31524f/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:30:09,402 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:30:09,404 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/afc8ac57-bb2d-4548-8358-a778da45737f/click {"id": "afc8ac57-bb2d-4548-8358-a778da45737f"},Normal,Benign,Benign,None
+2021-06-02:08:30:19,980 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-02:08:30:19,990 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:30:19,991 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/ecaabd91-204f-4ee1-9a78-8dc7a6499522/click {"id": "ecaabd91-204f-4ee1-9a78-8dc7a6499522"},Normal,Benign,Benign,None
+2021-06-02:08:30:20,274 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:30:40,282 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-02:08:30:40,646 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:30:40,647 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:30:41,173 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/1fe53ba6-94c2-4fdb-84d6-f945f0049e27/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:30:41,173 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:30:51,183 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-02:08:30:51,184 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:30:51,189 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:30:51,189 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:31:11,883 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:31:12,387 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:31:22,400 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:31:22,407 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:31:22,407 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:31:22,408 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/6201362e-1503-4ee7-9e43-4337da223b46/click {"id": "6201362e-1503-4ee7-9e43-4337da223b46"},Normal,Benign,Benign,None
+2021-06-02:08:31:22,686 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:31:43,67 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:31:43,616 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/ec8e0022-ee4c-4809-9160-1b5d5cd74a63/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:31:53,628 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:31:53,634 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/43d383a9-a907-43a1-87aa-ef9ec078e515/click {"id": "43d383a9-a907-43a1-87aa-ef9ec078e515"},Normal,Benign,Benign,None
+2021-06-02:08:31:53,912 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/43d383a9-a907-43a1-87aa-ef9ec078e515/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:31:53,912 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:32:14,319 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/ef49b44a-e6ae-4478-ae31-832832f21d52/click {"id": "ef49b44a-e6ae-4478-ae31-832832f21d52"},Normal,Benign,Benign,None
+2021-06-02:08:32:24,866 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-02:08:32:25,151 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/d1accce4-00b5-4530-a99f-392bc17e6fce/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:32:45,172 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-02:08:32:45,535 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:32:45,535 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/6a15483a-4302-4111-90db-7bdc14f2e1d2/click {"id": "6a15483a-4302-4111-90db-7bdc14f2e1d2"},Normal,Benign,Benign,None
+2021-06-02:08:32:46,57 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/6a15483a-4302-4111-90db-7bdc14f2e1d2/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:32:56,69 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:32:56,77 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:32:56,77 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:32:56,78 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/6bc93892-f6ee-4e2c-9228-a9b09df64ad6/click {"id": "6bc93892-f6ee-4e2c-9228-a9b09df64ad6"},Normal,Benign,Benign,None
+2021-06-02:08:32:56,357 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/6bc93892-f6ee-4e2c-9228-a9b09df64ad6/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:32:56,358 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:33:16,797 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:33:16,797 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:33:16,798 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/81f10b39-f7c3-46a7-ab6a-e09a20fd2268/click {"id": "81f10b39-f7c3-46a7-ab6a-e09a20fd2268"},Normal,Benign,Benign,None
+2021-06-02:08:33:17,314 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/81f10b39-f7c3-46a7-ab6a-e09a20fd2268/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:33:17,315 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:33:27,331 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:33:27,331 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:33:47,998 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:33:47,998 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:33:48,527 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/d4395116-ed5d-4ece-9142-dfcbfc069e6b/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:33:58,534 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-02:08:33:58,547 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:33:58,548 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:33:58,846 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/3c1d1de3-4a9d-4ac3-8e29-1ec919db3152/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:33:58,847 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:34:19,815 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/e9c947ff-1423-429b-bcdb-79e8016a9ddc/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:34:29,827 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:34:29,832 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:34:30,106 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/5dfbcd72-fafd-4e59-91da-286b59c1977a/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:34:50,119 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-02:08:34:50,569 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:34:50,572 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/3cef4577-b4df-43b6-9c3b-30be66fd7dcf/click {"id": "3cef4577-b4df-43b6-9c3b-30be66fd7dcf"},Normal,Benign,Benign,None
+2021-06-02:08:34:51,84 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/3cef4577-b4df-43b6-9c3b-30be66fd7dcf/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:34:51,85 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:35:01,103 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:35:01,104 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/01524761-3791-4ca0-9243-068d6648fcd4/click {"id": "01524761-3791-4ca0-9243-068d6648fcd4"},Normal,Benign,Benign,None
+2021-06-02:08:35:21,393 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-02:08:35:21,796 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:35:21,796 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:35:22,314 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/d8f1b7c5-f815-4b31-8a1e-2683b23e638a/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:35:32,325 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-02:08:35:32,337 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:35:32,622 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:35:52,633 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-02:08:35:53,50 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:35:53,610 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:36:24,295 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:36:24,296 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:36:34,854 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-02:08:36:35,142 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/dc98dc3d-4b33-418c-8b31-580060faa3ce/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:36:55,163 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-02:08:36:55,623 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:36:56,173 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:37:06,197 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:37:06,197 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/7957089b-4e18-41dc-a1d9-ce19ebfcd1fa/click {"id": "7957089b-4e18-41dc-a1d9-ce19ebfcd1fa"},Normal,Benign,Benign,None
+2021-06-02:08:37:06,487 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:37:26,886 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:37:27,373 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:37:37,390 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:37:37,673 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/bd8b29db-41dc-4cd8-a6e6-c82c57a0ecf8/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:37:37,673 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:37:58,105 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:37:58,106 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:37:58,669 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:38:08,678 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-02:08:38:08,680 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:38:08,691 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:38:29,2 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-02:08:38:39,843 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:38:39,851 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:38:39,851 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/2ab83678-f3ed-4978-a23d-da742df5207e/click {"id": "2ab83678-f3ed-4978-a23d-da742df5207e"},Normal,Benign,Benign,None
+2021-06-02:08:39:00,554 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:39:00,555 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:39:00,555 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/cc932fbb-1668-4ae3-9d2b-8a9c6f1c07d1/click {"id": "cc932fbb-1668-4ae3-9d2b-8a9c6f1c07d1"},Normal,Benign,Benign,None
+2021-06-02:08:39:11,85 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:39:11,96 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:39:11,97 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/3716536c-746b-46f9-8f9a-94e1cfb75368/click {"id": "3716536c-746b-46f9-8f9a-94e1cfb75368"},Normal,Benign,Benign,None
+2021-06-02:08:39:11,380 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/3716536c-746b-46f9-8f9a-94e1cfb75368/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:39:11,380 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:39:31,401 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-02:08:39:31,788 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:39:32,315 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:39:42,326 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-02:08:39:42,610 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:40:03,44 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:40:03,576 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/194d0b75-5d0c-43d6-916e-321cb4a03ea5/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:40:13,588 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-02:08:40:13,590 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:40:13,599 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:40:13,878 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/ca8da1b3-7810-48d3-ab92-80bd162d4bad/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:40:13,878 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:40:34,298 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:40:44,786 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-02:08:40:45,69 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/60554592-c084-4c86-a344-40db178f199e/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:40:45,69 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:41:05,88 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-02:08:41:05,509 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/ca11bd62-a730-4e69-9d35-36bd5cb1647f/click {"id": "ca11bd62-a730-4e69-9d35-36bd5cb1647f"},Normal,Benign,Benign,None
+2021-06-02:08:41:16,24 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:41:16,301 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:41:36,322 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-02:08:41:36,728 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:41:37,266 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/378b50af-b8db-4a1f-8e35-8dee7c1b9436/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:41:37,267 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:41:47,270 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-02:08:41:47,279 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:41:47,280 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/04c3ab26-319b-4a2f-a4ec-121af70b8c83/click {"id": "04c3ab26-319b-4a2f-a4ec-121af70b8c83"},Normal,Benign,Benign,None
+2021-06-02:08:41:47,557 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/04c3ab26-319b-4a2f-a4ec-121af70b8c83/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:41:47,557 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:42:07,970 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:42:07,971 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:42:07,971 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/43d28ea9-3f8e-4609-b232-800ba3aaccae/click {"id": "43d28ea9-3f8e-4609-b232-800ba3aaccae"},Normal,Benign,Benign,None
+2021-06-02:08:42:08,467 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/43d28ea9-3f8e-4609-b232-800ba3aaccae/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:42:08,467 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:42:18,478 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:42:39,123 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/61d1a961-1f91-4f07-be90-d3b54da439fe/click {"id": "61d1a961-1f91-4f07-be90-d3b54da439fe"},Normal,Benign,Benign,None
+2021-06-02:08:42:49,613 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-02:08:42:49,615 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:42:49,622 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:42:49,893 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:43:11,320 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/591957a8-da74-4904-86f3-9034537f493f/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:43:11,320 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:43:21,322 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-06-02:08:43:21,327 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:43:21,328 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:43:21,328 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/402b0c20-85b9-4426-9057-bb59f1580650/click {"id": "402b0c20-85b9-4426-9057-bb59f1580650"},Normal,Benign,Benign,None
+2021-06-02:08:43:21,587 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/402b0c20-85b9-4426-9057-bb59f1580650/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:43:41,609 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-06-02:08:43:42,18 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-02:08:43:42,19 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/04cef315-2a4b-4fbf-912f-1e9f58689775/click {"id": "04cef315-2a4b-4fbf-912f-1e9f58689775"},Normal,Benign,Benign,None
+2021-06-02:08:43:52,566 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-02:08:43:52,838 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/df21f3b2-f0d8-4176-a297-7b691b3145eb/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:44:13,284 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:44:13,757 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/3bc8b6a4-703d-4b2c-bcca-0a1992f8c91d/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:44:13,757 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:44:23,768 INFO     [worker_check_mail.py:100] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-06-02:08:44:23,776 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element HTTP/1.1" 404 288,Normal,Benign,Benign,None
+2021-06-02:08:44:23,777 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:44:23,782 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/a7c2481a-98eb-4f22-adda-37d4d609387a/click {"id": "a7c2481a-98eb-4f22-adda-37d4d609387a"},Normal,Benign,Benign,None
+2021-06-02:08:44:24,47 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/a7c2481a-98eb-4f22-adda-37d4d609387a/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:44:24,48 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:44:24,282 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:44:24,282 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/b6adcd4f-b49f-477a-b51e-d7619b6eb76d/click {"id": "b6adcd4f-b49f-477a-b51e-d7619b6eb76d"},Normal,Benign,Benign,None
+2021-06-02:08:44:24,563 DEBUG    [connectionpool.py:396] http://127.0.0.1:49535 "POST /session/fe90381c-7f99-46dd-9778-00c69b1aca8f/element/b6adcd4f-b49f-477a-b51e-d7619b6eb76d/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-02:08:44:24,564 INFO     [worker_check_mail.py:109] User (mail112@thedapt.xyz) Signed out of mail portal,Normal,Benign,Benign,None
+2021-06-02:08:44:34,574 DEBUG    [remote_connection.py:388] DELETE http://127.0.0.1:49535/session/fe90381c-7f99-46dd-9778-00c69b1aca8f {},Normal,Benign,Benign,None
+2021-06-02:08:44:40,115 INFO     [worker_check_mail.py:114] Browser has been closed,Normal,Benign,Benign,None
+2021-05-31:08:11:36,733 DEBUG    [connectionpool.py:208] Starting new HTTP connection (1): 127.0.0.1,Normal,Benign,Benign,None
+2021-05-31:08:11:51,255 DEBUG    [connectionpool.py:396] http://127.0.0.1:34729 "POST /session HTTP/1.1" 200 705,Normal,Benign,Benign,None
+2021-05-31:08:11:51,258 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-31:08:11:56,951 DEBUG    [connectionpool.py:396] http://127.0.0.1:34729 "POST /session/973a071d-b7a3-4d5e-a64d-f38abface855/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-05-31:08:11:57,653 DEBUG    [connectionpool.py:396] http://127.0.0.1:34729 "POST /session/973a071d-b7a3-4d5e-a64d-f38abface855/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-05-31:08:11:57,654 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-31:08:12:08,185 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element/2a68435e-59be-4808-bede-17c2b81ac858/value {"text": "mail112@thedapt.xyz", "value": ["m", "a", "i", "l", "1", "1", "2", "@", "t", "h", "e", "d", "a", "p", "t", ".", "x", "y", "z"], "id": "2a68435e-59be-4808-bede-17c2b81ac858"},Normal,Benign,Benign,None
+2021-05-31:08:12:08,255 DEBUG    [connectionpool.py:396] http://127.0.0.1:34729 "POST /session/973a071d-b7a3-4d5e-a64d-f38abface855/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-05-31:08:12:08,255 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-31:08:12:08,256 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element/9bae2d6a-86ae-40a1-b54a-242ef92c608c/value {"text": "Cloud$erver", "value": ["C", "l", "o", "u", "d", "$", "e", "r", "v", "e", "r"], "id": "9bae2d6a-86ae-40a1-b54a-242ef92c608c"},Normal,Benign,Benign,None
+2021-05-31:08:12:08,279 DEBUG    [connectionpool.py:396] http://127.0.0.1:34729 "POST /session/973a071d-b7a3-4d5e-a64d-f38abface855/element/9bae2d6a-86ae-40a1-b54a-242ef92c608c/value HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-05-31:08:12:08,280 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-31:08:12:08,280 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element {"using": "css selector", "value": "[name=\"submit\"]"},Normal,Benign,Benign,None
+2021-05-31:08:12:08,290 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-31:08:12:28,576 INFO     [worker_check_mail.py:84] Successfully logged in the mail portal for mail112@thedapt.xyz,Normal,Benign,Benign,None
+2021-05-31:08:12:28,589 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-31:08:12:29,254 DEBUG    [connectionpool.py:396] http://127.0.0.1:34729 "POST /session/973a071d-b7a3-4d5e-a64d-f38abface855/element/ce049895-a7d8-40fc-815d-c3176704db79/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-05-31:08:12:29,255 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element {"using": "link text", "value": "Download"},Normal,Benign,Benign,None
+2021-05-31:08:12:29,846 DEBUG    [connectionpool.py:396] http://127.0.0.1:34729 "POST /session/973a071d-b7a3-4d5e-a64d-f38abface855/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-05-31:08:12:29,851 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element/9e6179e9-bcb2-4522-b2ba-aa9bd0adaa11/click {"id": "9e6179e9-bcb2-4522-b2ba-aa9bd0adaa11"},Normal,Benign,Benign,None
+2021-05-31:08:12:30,195 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-31:08:12:50,686 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element/c3b9fbf4-8378-4c88-a1dd-25cca75fb42d/click {"id": "c3b9fbf4-8378-4c88-a1dd-25cca75fb42d"},Normal,Benign,Benign,None
+2021-05-31:08:12:50,993 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-31:08:12:55,998 INFO     [worker_check_mail.py:99] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-05-31:08:12:56,6 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element/bba7bfb7-5814-480d-8cf4-1b3d01465a8e/click {"id": "bba7bfb7-5814-480d-8cf4-1b3d01465a8e"},Normal,Benign,Benign,None
+2021-05-31:08:12:56,273 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-31:08:12:57,414 DEBUG    [connectionpool.py:396] http://127.0.0.1:34729 "POST /session/973a071d-b7a3-4d5e-a64d-f38abface855/element/8072aa23-64fb-4da4-8921-1150fba1b118/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-05-31:08:13:17,847 DEBUG    [connectionpool.py:396] http://127.0.0.1:34729 "POST /session/973a071d-b7a3-4d5e-a64d-f38abface855/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-05-31:08:13:17,848 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element/1b11b54e-3248-496f-9cfc-bb74c11073a6/click {"id": "1b11b54e-3248-496f-9cfc-bb74c11073a6"},Normal,Benign,Benign,None
+2021-05-31:08:13:18,352 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-31:08:13:23,358 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-05-31:08:13:23,367 DEBUG    [connectionpool.py:396] http://127.0.0.1:34729 "POST /session/973a071d-b7a3-4d5e-a64d-f38abface855/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-05-31:08:13:23,638 DEBUG    [connectionpool.py:396] http://127.0.0.1:34729 "POST /session/973a071d-b7a3-4d5e-a64d-f38abface855/element/3803b4d2-2324-4bcd-b2ad-254947adcc9a/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-05-31:08:13:23,639 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element {"using": "link text", "value": "Download"},Normal,Benign,Benign,None
+2021-05-31:08:13:24,185 DEBUG    [connectionpool.py:396] http://127.0.0.1:34729 "POST /session/973a071d-b7a3-4d5e-a64d-f38abface855/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-05-31:08:13:24,186 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element/8442f62f-d5f2-482b-ad90-b6b3c25341c2/click {"id": "8442f62f-d5f2-482b-ad90-b6b3c25341c2"},Normal,Benign,Benign,None
+2021-05-31:08:13:44,865 DEBUG    [connectionpool.py:396] http://127.0.0.1:34729 "POST /session/973a071d-b7a3-4d5e-a64d-f38abface855/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-05-31:08:13:44,865 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-31:08:13:45,342 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-31:08:13:50,361 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element/a1a3e271-204f-4199-a94e-77e894b785a5/click {"id": "a1a3e271-204f-4199-a94e-77e894b785a5"},Normal,Benign,Benign,None
+2021-05-31:08:13:50,640 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-31:08:13:50,640 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element {"using": "link text", "value": "Download"},Normal,Benign,Benign,None
+2021-05-31:08:13:51,317 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-31:08:13:51,317 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element/2ea01cec-2935-4c2c-bb02-937228dd623b/click {"id": "2ea01cec-2935-4c2c-bb02-937228dd623b"},Normal,Benign,Benign,None
+2021-05-31:08:13:51,692 DEBUG    [connectionpool.py:396] http://127.0.0.1:34729 "POST /session/973a071d-b7a3-4d5e-a64d-f38abface855/element/2ea01cec-2935-4c2c-bb02-937228dd623b/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-05-31:08:14:12,127 DEBUG    [connectionpool.py:396] http://127.0.0.1:34729 "POST /session/973a071d-b7a3-4d5e-a64d-f38abface855/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-05-31:08:14:12,128 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element/4dd3c694-2ff7-4ed6-945a-2ba9fc8cc1f3/click {"id": "4dd3c694-2ff7-4ed6-945a-2ba9fc8cc1f3"},Normal,Benign,Benign,None
+2021-05-31:08:14:17,635 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-05-31:08:14:17,642 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element/2d2c2289-fd8c-4f04-aae8-09d3c27a8fc8/click {"id": "2d2c2289-fd8c-4f04-aae8-09d3c27a8fc8"},Normal,Benign,Benign,None
+2021-05-31:08:14:17,918 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-31:08:14:17,918 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element {"using": "link text", "value": "Download"},Normal,Benign,Benign,None
+2021-05-31:08:14:18,622 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-31:08:14:18,962 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-31:08:14:38,983 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-05-31:08:14:39,369 DEBUG    [connectionpool.py:396] http://127.0.0.1:34729 "POST /session/973a071d-b7a3-4d5e-a64d-f38abface855/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-05-31:08:14:39,370 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-31:08:14:39,922 DEBUG    [connectionpool.py:396] http://127.0.0.1:34729 "POST /session/973a071d-b7a3-4d5e-a64d-f38abface855/element/dc2f64e3-c705-4c88-a93a-81aa2aee9d31/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-05-31:08:14:39,928 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-31:08:14:44,934 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-05-31:08:14:44,943 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element/2e0c059e-19c0-47aa-a65c-bbd2612e7f06/click {"id": "2e0c059e-19c0-47aa-a65c-bbd2612e7f06"},Normal,Benign,Benign,None
+2021-05-31:08:14:45,202 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-31:08:14:46,14 DEBUG    [connectionpool.py:396] http://127.0.0.1:34729 "POST /session/973a071d-b7a3-4d5e-a64d-f38abface855/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-05-31:08:14:46,15 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element/875afe15-907c-4c45-ab3c-b04841fa6d00/click {"id": "875afe15-907c-4c45-ab3c-b04841fa6d00"},Normal,Benign,Benign,None
+2021-05-31:08:14:46,403 DEBUG    [connectionpool.py:396] http://127.0.0.1:34729 "POST /session/973a071d-b7a3-4d5e-a64d-f38abface855/element/875afe15-907c-4c45-ab3c-b04841fa6d00/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-05-31:08:15:06,425 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-05-31:08:15:07,426 DEBUG    [connectionpool.py:396] http://127.0.0.1:34729 "POST /session/973a071d-b7a3-4d5e-a64d-f38abface855/element/5ed71257-2e97-4b16-8d92-561f8cdea3e9/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-05-31:08:15:12,432 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-05-31:08:15:12,440 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-31:08:15:12,724 DEBUG    [connectionpool.py:396] http://127.0.0.1:34729 "POST /session/973a071d-b7a3-4d5e-a64d-f38abface855/element/f67f4b30-aa96-4066-8b0c-779d9c7c58c5/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-05-31:08:15:12,725 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element {"using": "link text", "value": "Download"},Normal,Benign,Benign,None
+2021-05-31:08:15:13,472 DEBUG    [connectionpool.py:396] http://127.0.0.1:34729 "POST /session/973a071d-b7a3-4d5e-a64d-f38abface855/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-05-31:08:15:13,473 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element/73599113-9095-4bdf-a3ce-bbdfa96d50b7/click {"id": "73599113-9095-4bdf-a3ce-bbdfa96d50b7"},Normal,Benign,Benign,None
+2021-05-31:08:15:13,840 DEBUG    [connectionpool.py:396] http://127.0.0.1:34729 "POST /session/973a071d-b7a3-4d5e-a64d-f38abface855/element/73599113-9095-4bdf-a3ce-bbdfa96d50b7/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-05-31:08:15:13,841 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-31:08:15:33,842 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-05-31:08:15:34,262 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element/9e885eb3-8469-47f0-8ab3-c508ce8eacc9/click {"id": "9e885eb3-8469-47f0-8ab3-c508ce8eacc9"},Normal,Benign,Benign,None
+2021-05-31:08:15:39,774 INFO     [worker_check_mail.py:99] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-05-31:08:15:39,776 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-05-31:08:15:39,787 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element/106244b5-059f-4c78-bccb-9cf84a5bd60b/click {"id": "106244b5-059f-4c78-bccb-9cf84a5bd60b"},Normal,Benign,Benign,None
+2021-05-31:08:15:40,59 DEBUG    [connectionpool.py:396] http://127.0.0.1:34729 "POST /session/973a071d-b7a3-4d5e-a64d-f38abface855/element/106244b5-059f-4c78-bccb-9cf84a5bd60b/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-05-31:08:15:40,59 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-31:08:15:40,599 DEBUG    [connectionpool.py:396] http://127.0.0.1:34729 "POST /session/973a071d-b7a3-4d5e-a64d-f38abface855/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-05-31:08:15:40,600 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element/6e32d36d-fe13-42d9-b63a-ee1ca987968c/click {"id": "6e32d36d-fe13-42d9-b63a-ee1ca987968c"},Normal,Benign,Benign,None
+2021-05-31:08:15:40,912 DEBUG    [connectionpool.py:396] http://127.0.0.1:34729 "POST /session/973a071d-b7a3-4d5e-a64d-f38abface855/element/6e32d36d-fe13-42d9-b63a-ee1ca987968c/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-05-31:08:16:00,922 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-05-31:08:16:01,270 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-31:08:16:01,271 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element/7dd39c61-f842-491f-8730-ebd77bc6f20b/click {"id": "7dd39c61-f842-491f-8730-ebd77bc6f20b"},Normal,Benign,Benign,None
+2021-05-31:08:16:01,749 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-31:08:16:06,752 INFO     [worker_check_mail.py:99] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-05-31:08:16:06,752 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-05-31:08:16:06,759 DEBUG    [connectionpool.py:396] http://127.0.0.1:34729 "POST /session/973a071d-b7a3-4d5e-a64d-f38abface855/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-05-31:08:16:06,760 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-31:08:16:07,49 DEBUG    [connectionpool.py:396] http://127.0.0.1:34729 "POST /session/973a071d-b7a3-4d5e-a64d-f38abface855/element/31a14d92-2712-42d9-99bc-2ae4af12fbe8/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-05-31:08:16:07,50 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-31:08:16:07,763 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element/f7d396b5-3fb8-41ec-a0ab-dceefd9b9f49/click {"id": "f7d396b5-3fb8-41ec-a0ab-dceefd9b9f49"},Normal,Benign,Benign,None
+2021-05-31:08:16:08,152 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-31:08:16:28,174 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-05-31:08:16:28,619 DEBUG    [connectionpool.py:396] http://127.0.0.1:34729 "POST /session/973a071d-b7a3-4d5e-a64d-f38abface855/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-05-31:08:16:28,620 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element/83dacb57-8ca6-43d8-902a-f0be89806f7b/click {"id": "83dacb57-8ca6-43d8-902a-f0be89806f7b"},Normal,Benign,Benign,None
+2021-05-31:08:16:34,218 INFO     [worker_check_mail.py:99] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-05-31:08:16:34,218 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-05-31:08:16:34,225 DEBUG    [connectionpool.py:396] http://127.0.0.1:34729 "POST /session/973a071d-b7a3-4d5e-a64d-f38abface855/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-05-31:08:16:34,225 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element/e4f64c9e-8adf-4faf-a264-5b70b0cc653e/click {"id": "e4f64c9e-8adf-4faf-a264-5b70b0cc653e"},Normal,Benign,Benign,None
+2021-05-31:08:16:34,508 DEBUG    [connectionpool.py:396] http://127.0.0.1:34729 "POST /session/973a071d-b7a3-4d5e-a64d-f38abface855/element/e4f64c9e-8adf-4faf-a264-5b70b0cc653e/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-05-31:08:16:35,233 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-31:08:16:35,233 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element/86dd30a6-4ad0-4e75-a519-119f788a3fcc/click {"id": "86dd30a6-4ad0-4e75-a519-119f788a3fcc"},Normal,Benign,Benign,None
+2021-05-31:08:16:35,594 DEBUG    [connectionpool.py:396] http://127.0.0.1:34729 "POST /session/973a071d-b7a3-4d5e-a64d-f38abface855/element/86dd30a6-4ad0-4e75-a519-119f788a3fcc/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-05-31:08:16:56,465 DEBUG    [connectionpool.py:396] http://127.0.0.1:34729 "POST /session/973a071d-b7a3-4d5e-a64d-f38abface855/element/89101ce3-7a80-4b58-9035-689fdd00ef90/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-05-31:08:17:01,471 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-05-31:08:17:01,480 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-31:08:17:01,772 DEBUG    [connectionpool.py:396] http://127.0.0.1:34729 "POST /session/973a071d-b7a3-4d5e-a64d-f38abface855/element/28487eb4-8084-44f2-9d04-e35a8921bfeb/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-05-31:08:17:01,772 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-31:08:17:02,475 DEBUG    [connectionpool.py:396] http://127.0.0.1:34729 "POST /session/973a071d-b7a3-4d5e-a64d-f38abface855/element HTTP/1.1" 404 286,Normal,Benign,Benign,None
+2021-05-31:08:17:02,476 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-31:08:17:02,503 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-31:08:17:03,270 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-31:08:17:03,270 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855/element/cff7269c-fbd3-4035-a9f4-6147043c9b13/click {"id": "cff7269c-fbd3-4035-a9f4-6147043c9b13"},Normal,Benign,Benign,None
+2021-05-31:08:17:03,547 INFO     [worker_check_mail.py:108] User (mail112@thedapt.xyz) Signed out of mail portal,Normal,Benign,Benign,None
+2021-05-31:08:17:13,558 DEBUG    [remote_connection.py:388] DELETE http://127.0.0.1:34729/session/973a071d-b7a3-4d5e-a64d-f38abface855 {},Normal,Benign,Benign,None
+2021-05-31:08:17:15,719 DEBUG    [connectionpool.py:396] http://127.0.0.1:34729 "DELETE /session/973a071d-b7a3-4d5e-a64d-f38abface855 HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-05-31:08:17:15,721 INFO     [worker_check_mail.py:113] Browser has been closed,Normal,Benign,Benign,None
+2021-05-28:07:07:03,622 DEBUG    [connectionpool.py:208] Starting new HTTP connection (1): 127.0.0.1,Normal,Benign,Benign,None
+2021-05-28:07:07:14,176 DEBUG    [connectionpool.py:396] http://127.0.0.1:52499 "POST /session HTTP/1.1" 200 704,Normal,Benign,Benign,None
+2021-05-28:07:07:14,179 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:52499/session/ba718b36-48d1-46e5-b300-5902951530e0/url {"url": "https://privateemail.com/"},Normal,Benign,Benign,None
+2021-05-28:07:07:17,813 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-28:07:07:17,813 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:52499/session/ba718b36-48d1-46e5-b300-5902951530e0/element {"using": "css selector", "value": ".header__actions"},Normal,Benign,Benign,None
+2021-05-28:07:07:17,913 DEBUG    [connectionpool.py:396] http://127.0.0.1:52499 "POST /session/ba718b36-48d1-46e5-b300-5902951530e0/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-05-28:07:07:17,914 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:52499/session/ba718b36-48d1-46e5-b300-5902951530e0/element {"using": "link text", "value": "Login"},Normal,Benign,Benign,None
+2021-05-28:07:07:18,333 DEBUG    [connectionpool.py:396] http://127.0.0.1:52499 "POST /session/ba718b36-48d1-46e5-b300-5902951530e0/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-05-28:07:07:18,794 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-28:07:07:28,805 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:52499/session/ba718b36-48d1-46e5-b300-5902951530e0/element {"using": "css selector", "value": "[id=\"txtMailbox\"]"},Normal,Benign,Benign,None
+2021-05-28:07:07:28,813 DEBUG    [connectionpool.py:396] http://127.0.0.1:52499 "POST /session/ba718b36-48d1-46e5-b300-5902951530e0/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-05-28:07:07:28,814 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-28:07:07:28,861 DEBUG    [connectionpool.py:396] http://127.0.0.1:52499 "POST /session/ba718b36-48d1-46e5-b300-5902951530e0/element/1d747d56-f08b-4293-a37a-8790a262c091/value HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-05-28:07:07:28,861 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-28:07:07:28,861 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:52499/session/ba718b36-48d1-46e5-b300-5902951530e0/element {"using": "css selector", "value": "[id=\"txtPwd\"]"},Normal,Benign,Benign,None
+2021-05-28:07:07:28,880 DEBUG    [connectionpool.py:396] http://127.0.0.1:52499 "POST /session/ba718b36-48d1-46e5-b300-5902951530e0/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-05-28:07:07:28,881 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-28:07:07:28,881 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:52499/session/ba718b36-48d1-46e5-b300-5902951530e0/element/d73a33dd-5294-4300-a317-27e8ca1c10b8/value {"text": "Cloud$erver", "value": ["C", "l", "o", "u", "d", "$", "e", "r", "v", "e", "r"], "id": "d73a33dd-5294-4300-a317-27e8ca1c10b8"},Normal,Benign,Benign,None
+2021-05-28:07:07:28,913 DEBUG    [connectionpool.py:396] http://127.0.0.1:52499 "POST /session/ba718b36-48d1-46e5-b300-5902951530e0/element/d73a33dd-5294-4300-a317-27e8ca1c10b8/value HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-05-28:07:07:28,924 DEBUG    [connectionpool.py:396] http://127.0.0.1:52499 "POST /session/ba718b36-48d1-46e5-b300-5902951530e0/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-05-28:07:07:28,924 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-28:07:07:29,223 DEBUG    [connectionpool.py:396] http://127.0.0.1:52499 "POST /session/ba718b36-48d1-46e5-b300-5902951530e0/element/1fcc9ba7-269b-4b47-acf1-3ce04f9d9b68/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-05-28:07:07:49,242 INFO     [worker_check_mail.py:84] Successfully logged in the mail portal for mail112@thedapt.xyz,Normal,Benign,Benign,None
+2021-05-28:07:07:49,257 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-28:07:07:50,30 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-28:07:07:50,31 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:52499/session/ba718b36-48d1-46e5-b300-5902951530e0/element {"using": "link text", "value": "Download"},Normal,Benign,Benign,None
+2021-05-28:07:07:50,756 DEBUG    [connectionpool.py:396] http://127.0.0.1:52499 "POST /session/ba718b36-48d1-46e5-b300-5902951530e0/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-05-28:07:07:50,757 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-28:07:07:50,758 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:52499/session/ba718b36-48d1-46e5-b300-5902951530e0/element/8446dafa-aabc-4119-975f-5657dd11a455/click {"id": "8446dafa-aabc-4119-975f-5657dd11a455"},Normal,Benign,Benign,None
+2021-05-28:07:08:11,199 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:52499/session/ba718b36-48d1-46e5-b300-5902951530e0/element {"using": "link text", "value": "Delete"},Normal,Benign,Benign,None
+2021-05-28:07:08:11,658 DEBUG    [connectionpool.py:396] http://127.0.0.1:52499 "POST /session/ba718b36-48d1-46e5-b300-5902951530e0/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-05-28:07:08:11,945 DEBUG    [connectionpool.py:396] http://127.0.0.1:52499 "POST /session/ba718b36-48d1-46e5-b300-5902951530e0/element/fcaca041-fe17-4c7d-80a8-a897b28f7cae/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-05-28:07:08:16,951 INFO     [worker_check_mail.py:99] Mail Read and Deleted,Normal,Benign,Benign,None
+2021-05-28:07:08:16,959 DEBUG    [connectionpool.py:396] http://127.0.0.1:52499 "POST /session/ba718b36-48d1-46e5-b300-5902951530e0/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-05-28:07:08:16,960 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:52499/session/ba718b36-48d1-46e5-b300-5902951530e0/element/8a560b96-a714-4b90-87ce-1e22653666d7/click {"id": "8a560b96-a714-4b90-87ce-1e22653666d7"},Normal,Benign,Benign,None
+2021-05-28:07:08:17,205 DEBUG    [connectionpool.py:396] http://127.0.0.1:52499 "POST /session/ba718b36-48d1-46e5-b300-5902951530e0/element/8a560b96-a714-4b90-87ce-1e22653666d7/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-05-28:07:08:17,206 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-28:07:08:17,206 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:52499/session/ba718b36-48d1-46e5-b300-5902951530e0/element {"using": "link text", "value": "Download"},Normal,Benign,Benign,None
+2021-05-28:07:08:17,757 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-28:07:08:17,758 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:52499/session/ba718b36-48d1-46e5-b300-5902951530e0/element {"using": "css selector", "value": ".contact-picture"},Normal,Benign,Benign,None
+2021-05-28:07:08:17,767 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:52499/session/ba718b36-48d1-46e5-b300-5902951530e0/element/dcef3ddc-0828-48df-8921-74029cce1366/click {"id": "dcef3ddc-0828-48df-8921-74029cce1366"},Normal,Benign,Benign,None
+2021-05-28:07:08:18,56 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-28:07:08:18,740 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-28:07:08:18,740 INFO     [worker_check_mail.py:108] User (mail112@thedapt.xyz) Signed out of mail portal,Normal,Benign,Benign,None
+2021-05-28:07:08:28,746 DEBUG    [remote_connection.py:388] DELETE http://127.0.0.1:52499/session/ba718b36-48d1-46e5-b300-5902951530e0 {},Normal,Benign,Benign,None
+2021-05-28:07:08:30,446 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-28:07:08:30,448 INFO     [worker_check_mail.py:113] Browser has been closed,Normal,Benign,Benign,None
+2021-05-26:12:18:31,271 DEBUG    [connectionpool.py:208] Starting new HTTP connection (1): 127.0.0.1,Normal,Benign,Benign,None
+2021-05-26:12:18:47,831 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:50659/session/617f0ae3-d7a4-4b7b-8fba-71c3144e5c44/element {"using": "css selector", "value": ".header__actions"},Normal,Benign,Benign,None
+2021-05-26:12:18:47,905 DEBUG    [connectionpool.py:396] http://127.0.0.1:50659 "POST /session/617f0ae3-d7a4-4b7b-8fba-71c3144e5c44/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-05-26:12:18:48,405 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:50659/session/617f0ae3-d7a4-4b7b-8fba-71c3144e5c44/element/bacbc6be-6914-4e4b-914b-723f39248487/click {"id": "bacbc6be-6914-4e4b-914b-723f39248487"},Normal,Benign,Benign,None
+2021-05-26:12:18:48,757 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-26:12:18:58,769 DEBUG    [connectionpool.py:396] http://127.0.0.1:50659 "POST /session/617f0ae3-d7a4-4b7b-8fba-71c3144e5c44/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-05-26:12:18:58,770 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-26:12:18:58,770 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:50659/session/617f0ae3-d7a4-4b7b-8fba-71c3144e5c44/element/1a289242-4484-400a-878e-17d538f1f9e8/value {"text": "mail112@thedapt.xyz", "value": ["m", "a", "i", "l", "1", "1", "2", "@", "t", "h", "e", "d", "a", "p", "t", ".", "x", "y", "z"], "id": "1a289242-4484-400a-878e-17d538f1f9e8"},Normal,Benign,Benign,None
+2021-05-26:12:18:58,821 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-26:12:18:58,842 DEBUG    [connectionpool.py:396] http://127.0.0.1:50659 "POST /session/617f0ae3-d7a4-4b7b-8fba-71c3144e5c44/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-05-26:12:18:58,843 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-26:12:18:58,873 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-26:12:18:58,873 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:50659/session/617f0ae3-d7a4-4b7b-8fba-71c3144e5c44/element {"using": "css selector", "value": "[name=\"submit\"]"},Normal,Benign,Benign,None
+2021-05-26:12:18:58,879 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:50659/session/617f0ae3-d7a4-4b7b-8fba-71c3144e5c44/element/63e3bcc8-b7ac-452e-9716-3994743bf9a9/click {"id": "63e3bcc8-b7ac-452e-9716-3994743bf9a9"},Normal,Benign,Benign,None
+2021-05-26:12:19:19,166 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:50659/session/617f0ae3-d7a4-4b7b-8fba-71c3144e5c44/element {"using": "css selector", "value": ".list-item"},Normal,Benign,Benign,None
+2021-05-26:12:19:19,175 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-26:12:19:19,894 DEBUG    [connectionpool.py:396] http://127.0.0.1:50659 "POST /session/617f0ae3-d7a4-4b7b-8fba-71c3144e5c44/element/f6244cfe-7c45-454c-89d6-ecaa6d957f23/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-05-26:12:19:19,894 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-26:12:19:19,895 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:50659/session/617f0ae3-d7a4-4b7b-8fba-71c3144e5c44/element {"using": "link text", "value": "Download"},Normal,Benign,Benign,None
+2021-05-26:12:19:20,533 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-26:12:19:20,533 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:50659/session/617f0ae3-d7a4-4b7b-8fba-71c3144e5c44/element/ee0a4700-6fb9-4701-8f7d-2af8736aefa7/click {"id": "ee0a4700-6fb9-4701-8f7d-2af8736aefa7"},Normal,Benign,Benign,None
+2021-05-26:12:19:20,829 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-26:12:19:20,829 DEBUG    [remote_connection.py:388] POST http://127.0.0.1:50659/session/617f0ae3-d7a4-4b7b-8fba-71c3144e5c44/element {"using": "link text", "value": "Sign out"},Normal,Benign,Benign,None
+2021-05-26:12:19:21,479 DEBUG    [connectionpool.py:396] http://127.0.0.1:50659 "POST /session/617f0ae3-d7a4-4b7b-8fba-71c3144e5c44/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-05-26:12:19:21,480 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-26:12:19:21,767 DEBUG    [connectionpool.py:396] http://127.0.0.1:50659 "POST /session/617f0ae3-d7a4-4b7b-8fba-71c3144e5c44/element/7e6a3233-8c4c-488f-8604-be20942e3006/click HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-05-26:12:19:21,767 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None
+2021-05-26:12:19:31,779 DEBUG    [remote_connection.py:388] DELETE http://127.0.0.1:50659/session/617f0ae3-d7a4-4b7b-8fba-71c3144e5c44 {},Normal,Benign,Benign,None
+2021-05-26:12:19:34,170 DEBUG    [remote_connection.py:440] Finished Request,Normal,Benign,Benign,None

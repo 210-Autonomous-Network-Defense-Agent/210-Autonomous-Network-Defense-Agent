@@ -1,0 +1,47 @@
+MAIN CAPSTONE DATASET — EXECUTION SUMMARY
+=========================================
+
+Selection seed: 42
+Normal-record selection: proportional by original file
+Per-file selection: deterministic SHA-256-derived seed
+Quota allocation: largest remainder method
+
+HOST
+----
+Original files processed: 59
+Normal records selected: 798,774
+Non-normal records retained: 518
+Parsing exceptions retained: 708
+Total host records: 800,000
+
+NETWORK
+-------
+Original files processed: 173
+Normal records selected: 602,757
+Valid non-normal records retained: 97,241
+Irregular attack exceptions retained separately: 2
+Irregular normal records excluded: 13,167
+Total network records: 700,000
+
+SNORT
+-----
+Validated JSON alerts retained: 2,751
+Original alert JSON file copied or modified: NO
+
+FINAL TOTAL
+-----------
+Host: 800,000
+Network: 700,000
+Snort: 2,751
+TOTAL: 1,502,751
+
+STRUCTURE
+---------
+host/: original host-log subfolders and filenames preserved
+network/: original network period folders and filenames preserved
+network/exceptions/irregular_attack_records.jsonl:
+    two retained irregular attack records with raw record text
+snort/alert_json.txt: original validated Snort alert file
+metadata/: sampling plan and execution documentation
+
+The original Unraveled source dataset was not modified.

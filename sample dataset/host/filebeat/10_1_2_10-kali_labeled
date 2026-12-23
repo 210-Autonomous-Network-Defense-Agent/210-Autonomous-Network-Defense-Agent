@@ -1,0 +1,124 @@
+LogEvent,Activity,Stage,DefenderResponse,Signature
+2021-07-02:07:25:17,670 DEBUG    [connectionpool.py:225] Starting new HTTP connection (1): 127.0.0.1:55477,Normal,Benign,Benign,None
+2021-07-02:07:25:25,677 DEBUG    [connectionpool.py:437] http://127.0.0.1:55477 "POST /session HTTP/1.1" 200 707,Normal,Benign,Benign,None
+2021-07-02:07:25:36,767 DEBUG    [connectionpool.py:437] http://127.0.0.1:55477 "POST /session/e7bbd4de-3eda-4447-a430-7853c812ba39/url HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-07-02:07:25:56,909 ERROR    [worker_check_mail.py:119] Mail check activity failed for mail210@thedapt.xyzdue to Message: Unable to locate element: Login,Normal,Benign,Benign,None
+2021-07-02:13:38:44,792 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:55423/session {"capabilities": {"firstMatch": [{}], "alwaysMatch": {"browserName": "firefox", "acceptInsecureCerts": true}}, "desiredCapabilities": {"browserName": "firefox", "acceptInsecureCerts": true}},Normal,Benign,Benign,None
+2021-07-02:13:38:44,798 DEBUG    [connectionpool.py:225] Starting new HTTP connection (1): 127.0.0.1:55423,Normal,Benign,Benign,None
+2021-07-02:13:39:10,164 DEBUG    [remote_connection.py:441] Finished Request,Normal,Benign,Benign,None
+2021-07-02:13:39:20,176 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:55423/session/f8242b87-3835-4128-ae33-45db76874f00/url {"url": "https://privateemail.com/"},Normal,Benign,Benign,None
+2021-07-02:13:39:21,606 DEBUG    [connectionpool.py:437] http://127.0.0.1:55423 "POST /session/f8242b87-3835-4128-ae33-45db76874f00/url HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-07-02:13:39:21,607 DEBUG    [remote_connection.py:441] Finished Request,Normal,Benign,Benign,None
+2021-07-02:13:39:41,819 ERROR    [worker_check_mail.py:119] Mail check activity failed for mail210@thedapt.xyzdue to Message: Unable to locate element: Login,Normal,Benign,Benign,None
+2021-07-01:18:03:54,153 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:59269/session {"capabilities": {"firstMatch": [{}], "alwaysMatch": {"browserName": "firefox", "acceptInsecureCerts": true}}, "desiredCapabilities": {"browserName": "firefox", "acceptInsecureCerts": true}},Normal,Benign,Benign,None
+2021-07-01:18:04:02,55 DEBUG    [connectionpool.py:437] http://127.0.0.1:59269 "POST /session HTTP/1.1" 200 707,Normal,Benign,Benign,None
+2021-07-01:18:04:12,981 DEBUG    [connectionpool.py:437] http://127.0.0.1:59269 "POST /session/c46c2c49-4a81-4570-943a-fae0b2d0bef4/url HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-07-01:18:04:33,1 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:59269/session/c46c2c49-4a81-4570-943a-fae0b2d0bef4/element {"using": "css selector", "value": ".header__actions"},Normal,Benign,Benign,None
+2021-07-01:18:04:33,105 DEBUG    [remote_connection.py:441] Finished Request,Normal,Benign,Benign,None
+2021-06-29:07:39:12,869 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:47251/session {"capabilities": {"firstMatch": [{}], "alwaysMatch": {"browserName": "firefox", "acceptInsecureCerts": true}}, "desiredCapabilities": {"browserName": "firefox", "acceptInsecureCerts": true}},Normal,Benign,Benign,None
+2021-06-29:07:40:14,557 DEBUG    [connectionpool.py:437] http://127.0.0.1:47251 "POST /session HTTP/1.1" 500 91,Normal,Benign,Benign,None
+2021-06-29:07:40:14,560 DEBUG    [remote_connection.py:441] Finished Request,Normal,Benign,Benign,None
+2021-06-27:14:59:33,292 DEBUG    [connectionpool.py:225] Starting new HTTP connection (1): 127.0.0.1:35403,Normal,Benign,Benign,None
+2021-06-27:15:00:10,957 DEBUG    [connectionpool.py:437] http://127.0.0.1:35403 "POST /session HTTP/1.1" 200 707,Normal,Benign,Benign,None
+2021-06-27:15:00:42,149 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:35403/session/1d470166-123b-4b56-ada9-abf71f2917b9/element {"using": "css selector", "value": ".header__actions"},Normal,Benign,Benign,None
+2021-06-27:15:00:42,160 DEBUG    [connectionpool.py:437] http://127.0.0.1:35403 "POST /session/1d470166-123b-4b56-ada9-abf71f2917b9/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-27:15:00:42,161 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:35403/session/1d470166-123b-4b56-ada9-abf71f2917b9/element {"using": "link text", "value": "Login"},Normal,Benign,Benign,None
+2021-06-27:15:00:42,256 DEBUG    [connectionpool.py:437] http://127.0.0.1:35403 "POST /session/1d470166-123b-4b56-ada9-abf71f2917b9/element HTTP/1.1" 404 283,Normal,Benign,Benign,None
+2021-06-25:08:16:01,95 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:56849/session {"capabilities": {"firstMatch": [{}], "alwaysMatch": {"browserName": "firefox", "acceptInsecureCerts": true}}, "desiredCapabilities": {"browserName": "firefox", "acceptInsecureCerts": true}},Normal,Benign,Benign,None
+2021-06-25:08:16:01,96 DEBUG    [connectionpool.py:225] Starting new HTTP connection (1): 127.0.0.1:56849,Normal,Benign,Benign,None
+2021-06-25:08:16:20,717 DEBUG    [remote_connection.py:441] Finished Request,Normal,Benign,Benign,None
+2021-06-25:08:16:31,544 DEBUG    [connectionpool.py:437] http://127.0.0.1:56849 "POST /session/d027adf3-2cc4-4a32-93b5-f26247f6d04c/url HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-25:08:16:31,545 DEBUG    [remote_connection.py:441] Finished Request,Normal,Benign,Benign,None
+2021-06-25:08:16:51,554 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:56849/session/d027adf3-2cc4-4a32-93b5-f26247f6d04c/element {"using": "css selector", "value": ".header__actions"},Normal,Benign,Benign,None
+2021-06-25:08:16:51,565 DEBUG    [connectionpool.py:437] http://127.0.0.1:56849 "POST /session/d027adf3-2cc4-4a32-93b5-f26247f6d04c/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-25:08:16:51,566 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:56849/session/d027adf3-2cc4-4a32-93b5-f26247f6d04c/element {"using": "link text", "value": "Login"},Normal,Benign,Benign,None
+2021-06-25:08:16:51,659 ERROR    [worker_check_mail.py:119] Mail check activity failed for mail210@thedapt.xyzdue to Message: Unable to locate element: Login,Normal,Benign,Benign,None
+2021-06-23:08:13:47,377 DEBUG    [remote_connection.py:441] Finished Request,Normal,Benign,Benign,None
+2021-06-23:08:13:57,385 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:50273/session/8f21ddfd-9aac-4dc8-849f-b9feb6f62fa5/url {"url": "https://privateemail.com/"},Normal,Benign,Benign,None
+2021-06-23:08:13:58,572 DEBUG    [connectionpool.py:437] http://127.0.0.1:50273 "POST /session/8f21ddfd-9aac-4dc8-849f-b9feb6f62fa5/url HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-23:08:13:58,573 DEBUG    [remote_connection.py:441] Finished Request,Normal,Benign,Benign,None
+2021-06-23:08:14:18,602 DEBUG    [connectionpool.py:437] http://127.0.0.1:50273 "POST /session/8f21ddfd-9aac-4dc8-849f-b9feb6f62fa5/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-23:08:14:18,602 DEBUG    [remote_connection.py:441] Finished Request,Normal,Benign,Benign,None
+2021-06-23:08:14:18,703 DEBUG    [connectionpool.py:437] http://127.0.0.1:50273 "POST /session/8f21ddfd-9aac-4dc8-849f-b9feb6f62fa5/element HTTP/1.1" 404 283,Normal,Benign,Benign,None
+2021-06-16:08:11:13,213 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:33693/session {"capabilities": {"firstMatch": [{}], "alwaysMatch": {"browserName": "firefox", "acceptInsecureCerts": true}}, "desiredCapabilities": {"browserName": "firefox", "acceptInsecureCerts": true}},Normal,Benign,Benign,None
+2021-06-16:08:11:13,214 DEBUG    [connectionpool.py:225] Starting new HTTP connection (1): 127.0.0.1:33693,Normal,Benign,Benign,None
+2021-06-16:08:11:31,252 DEBUG    [connectionpool.py:437] http://127.0.0.1:33693 "POST /session/7770ce03-3670-4122-a466-d29079dacb88/url HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-16:08:11:31,252 DEBUG    [remote_connection.py:441] Finished Request,Normal,Benign,Benign,None
+2021-06-16:08:11:51,273 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:33693/session/7770ce03-3670-4122-a466-d29079dacb88/element {"using": "css selector", "value": ".header__actions"},Normal,Benign,Benign,None
+2021-06-16:08:11:51,286 DEBUG    [connectionpool.py:437] http://127.0.0.1:33693 "POST /session/7770ce03-3670-4122-a466-d29079dacb88/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-16:08:11:51,286 DEBUG    [remote_connection.py:441] Finished Request,Normal,Benign,Benign,None
+2021-06-16:08:11:51,383 DEBUG    [remote_connection.py:441] Finished Request,Normal,Benign,Benign,None
+2021-06-15:09:15:30,12 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:35627/session {"capabilities": {"firstMatch": [{}], "alwaysMatch": {"browserName": "firefox", "acceptInsecureCerts": true}}, "desiredCapabilities": {"browserName": "firefox", "acceptInsecureCerts": true}},Normal,Benign,Benign,None
+2021-06-15:09:16:14,399 DEBUG    [connectionpool.py:437] http://127.0.0.1:35627 "POST /session HTTP/1.1" 200 707,Normal,Benign,Benign,None
+2021-06-15:09:16:24,409 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:35627/session/583e74d6-b423-4ac5-93d2-da9d1d7f671b/url {"url": "https://privateemail.com/"},Normal,Benign,Benign,None
+2021-06-15:09:16:45,291 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:35627/session/583e74d6-b423-4ac5-93d2-da9d1d7f671b/element {"using": "css selector", "value": ".header__actions"},Normal,Benign,Benign,None
+2021-06-15:09:16:45,304 DEBUG    [connectionpool.py:437] http://127.0.0.1:35627 "POST /session/583e74d6-b423-4ac5-93d2-da9d1d7f671b/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-15:09:16:45,305 DEBUG    [remote_connection.py:441] Finished Request,Normal,Benign,Benign,None
+2021-06-15:09:16:45,305 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:35627/session/583e74d6-b423-4ac5-93d2-da9d1d7f671b/element {"using": "link text", "value": "Login"},Normal,Benign,Benign,None
+2021-06-15:09:16:45,400 ERROR    [worker_check_mail.py:119] Mail check activity failed for mail210@thedapt.xyzdue to Message: Unable to locate element: Login,Normal,Benign,Benign,None
+2021-06-14:08:07:58,361 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:51995/session {"capabilities": {"firstMatch": [{}], "alwaysMatch": {"browserName": "firefox", "acceptInsecureCerts": true}}, "desiredCapabilities": {"browserName": "firefox", "acceptInsecureCerts": true}},Normal,Benign,Benign,None
+2021-06-14:08:07:58,363 DEBUG    [connectionpool.py:225] Starting new HTTP connection (1): 127.0.0.1:51995,Normal,Benign,Benign,None
+2021-06-14:08:08:23,108 DEBUG    [remote_connection.py:441] Finished Request,Normal,Benign,Benign,None
+2021-06-14:08:08:33,119 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:51995/session/be76d469-e835-445e-82ce-9ce066c79b6f/url {"url": "https://privateemail.com/"},Normal,Benign,Benign,None
+2021-06-14:08:08:34,123 DEBUG    [remote_connection.py:441] Finished Request,Normal,Benign,Benign,None
+2021-06-14:08:08:54,151 DEBUG    [connectionpool.py:437] http://127.0.0.1:51995 "POST /session/be76d469-e835-445e-82ce-9ce066c79b6f/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-14:08:08:54,152 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:51995/session/be76d469-e835-445e-82ce-9ce066c79b6f/element {"using": "link text", "value": "Login"},Normal,Benign,Benign,None
+2021-06-14:08:08:54,247 DEBUG    [connectionpool.py:437] http://127.0.0.1:51995 "POST /session/be76d469-e835-445e-82ce-9ce066c79b6f/element HTTP/1.1" 404 283,Normal,Benign,Benign,None
+2021-06-11:08:15:41,391 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:43639/session {"capabilities": {"firstMatch": [{}], "alwaysMatch": {"browserName": "firefox", "acceptInsecureCerts": true}}, "desiredCapabilities": {"browserName": "firefox", "acceptInsecureCerts": true}},Normal,Benign,Benign,None
+2021-06-11:08:15:47,695 DEBUG    [connectionpool.py:437] http://127.0.0.1:43639 "POST /session HTTP/1.1" 200 707,Normal,Benign,Benign,None
+2021-06-11:08:15:59,55 DEBUG    [connectionpool.py:437] http://127.0.0.1:43639 "POST /session/aa77351f-d35a-4d17-b7a9-4e92aa0ff369/url HTTP/1.1" 200 14,Normal,Benign,Benign,None
+2021-06-11:08:15:59,57 DEBUG    [remote_connection.py:441] Finished Request,Normal,Benign,Benign,None
+2021-06-11:08:16:19,81 DEBUG    [remote_connection.py:441] Finished Request,Normal,Benign,Benign,None
+2021-06-11:08:16:19,178 DEBUG    [connectionpool.py:437] http://127.0.0.1:43639 "POST /session/aa77351f-d35a-4d17-b7a9-4e92aa0ff369/element HTTP/1.1" 404 283,Normal,Benign,Benign,None
+2021-06-11:08:16:19,178 DEBUG    [remote_connection.py:441] Finished Request,Normal,Benign,Benign,None
+2021-06-09:13:41:26,496 DEBUG    [remote_connection.py:441] Finished Request,Normal,Benign,Benign,None
+2021-06-09:13:41:46,506 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:48871/session/2718608b-0fc0-4dc6-9649-40ac45e51436/element {"using": "css selector", "value": ".header__actions"},Normal,Benign,Benign,None
+2021-06-09:13:41:46,521 DEBUG    [connectionpool.py:437] http://127.0.0.1:48871 "POST /session/2718608b-0fc0-4dc6-9649-40ac45e51436/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-09:13:41:46,522 DEBUG    [remote_connection.py:441] Finished Request,Normal,Benign,Benign,None
+2021-06-09:13:41:46,522 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:48871/session/2718608b-0fc0-4dc6-9649-40ac45e51436/element {"using": "link text", "value": "Login"},Normal,Benign,Benign,None
+2021-06-09:13:41:46,617 DEBUG    [connectionpool.py:437] http://127.0.0.1:48871 "POST /session/2718608b-0fc0-4dc6-9649-40ac45e51436/element HTTP/1.1" 404 283,Normal,Benign,Benign,None
+2021-06-09:13:41:46,618 ERROR    [worker_check_mail.py:119] Mail check activity failed for mail210@thedapt.xyzdue to Message: Unable to locate element: Login,Normal,Benign,Benign,None
+2021-06-07:08:27:13,203 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:51905/session {"capabilities": {"firstMatch": [{}], "alwaysMatch": {"browserName": "firefox", "acceptInsecureCerts": true}}, "desiredCapabilities": {"browserName": "firefox", "acceptInsecureCerts": true}},Normal,Benign,Benign,None
+2021-06-07:08:27:13,204 DEBUG    [connectionpool.py:225] Starting new HTTP connection (1): 127.0.0.1:51905,Normal,Benign,Benign,None
+2021-06-07:08:27:29,793 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:51905/session/aee106bd-3659-49b9-8358-20dbec452487/url {"url": "https://privateemail.com/"},Normal,Benign,Benign,None
+2021-06-07:08:27:30,673 DEBUG    [remote_connection.py:441] Finished Request,Normal,Benign,Benign,None
+2021-06-07:08:27:50,703 DEBUG    [connectionpool.py:437] http://127.0.0.1:51905 "POST /session/aee106bd-3659-49b9-8358-20dbec452487/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-07:08:27:50,704 DEBUG    [remote_connection.py:441] Finished Request,Normal,Benign,Benign,None
+2021-06-07:08:27:50,799 DEBUG    [connectionpool.py:437] http://127.0.0.1:51905 "POST /session/aee106bd-3659-49b9-8358-20dbec452487/element HTTP/1.1" 404 283,Normal,Benign,Benign,None
+2021-06-07:08:27:50,800 ERROR    [worker_check_mail.py:119] Mail check activity failed for mail210@thedapt.xyzdue to Message: Unable to locate element: Login,Normal,Benign,Benign,None
+2021-06-04:15:23:21,282 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:42317/session {"capabilities": {"firstMatch": [{}], "alwaysMatch": {"browserName": "firefox", "acceptInsecureCerts": true}}, "desiredCapabilities": {"browserName": "firefox", "acceptInsecureCerts": true}},Normal,Benign,Benign,None
+2021-06-04:15:23:28,205 DEBUG    [remote_connection.py:441] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:23:59,329 DEBUG    [connectionpool.py:437] http://127.0.0.1:42317 "POST /session/a9e416f1-3b44-4207-a9f4-0c785e15081c/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-06-04:15:23:59,329 DEBUG    [remote_connection.py:441] Finished Request,Normal,Benign,Benign,None
+2021-06-04:15:23:59,438 ERROR    [worker_check_mail.py:119] Mail check activity failed for mail210@thedapt.xyzdue to Message: Unable to locate element: Login,Normal,Benign,Benign,None
+2021-06-03:08:19:46,368 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:44401/session {"capabilities": {"firstMatch": [{}], "alwaysMatch": {"browserName": "firefox", "acceptInsecureCerts": true}}, "desiredCapabilities": {"browserName": "firefox", "acceptInsecureCerts": true}},Normal,Benign,Benign,None
+2021-06-03:08:20:23,538 DEBUG    [remote_connection.py:441] Finished Request,Normal,Benign,Benign,None
+2021-06-03:08:20:33,549 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:44401/session/8b626369-777c-4f47-bfb1-88e2a3094ff2/url {"url": "https://privateemail.com/"},Normal,Benign,Benign,None
+2021-06-03:08:20:34,963 DEBUG    [remote_connection.py:441] Finished Request,Normal,Benign,Benign,None
+2021-06-03:08:20:54,996 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:44401/session/8b626369-777c-4f47-bfb1-88e2a3094ff2/element {"using": "link text", "value": "Login"},Normal,Benign,Benign,None
+2021-06-02:08:35:12,603 DEBUG    [connectionpool.py:225] Starting new HTTP connection (1): 127.0.0.1:60375,Normal,Benign,Benign,None
+2021-06-02:08:35:17,285 DEBUG    [connectionpool.py:437] http://127.0.0.1:60375 "POST /session HTTP/1.1" 200 707,Normal,Benign,Benign,None
+2021-06-02:08:35:17,286 DEBUG    [remote_connection.py:441] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:35:48,425 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:60375/session/8938a67b-bd15-46ae-94dc-d9c434320f78/element {"using": "css selector", "value": ".header__actions"},Normal,Benign,Benign,None
+2021-06-02:08:35:48,439 DEBUG    [remote_connection.py:441] Finished Request,Normal,Benign,Benign,None
+2021-06-02:08:35:48,439 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:60375/session/8938a67b-bd15-46ae-94dc-d9c434320f78/element {"using": "link text", "value": "Login"},Normal,Benign,Benign,None
+2021-05-31:08:23:18,68 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:55625/session {"capabilities": {"firstMatch": [{}], "alwaysMatch": {"browserName": "firefox", "acceptInsecureCerts": true}}, "desiredCapabilities": {"browserName": "firefox", "acceptInsecureCerts": true}},Normal,Benign,Benign,None
+2021-05-31:08:23:25,74 DEBUG    [connectionpool.py:437] http://127.0.0.1:55625 "POST /session HTTP/1.1" 200 706,Normal,Benign,Benign,None
+2021-05-31:08:23:56,709 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:55625/session/fa2d7d07-f642-4cde-b296-217680b9b98b/element {"using": "css selector", "value": ".header__actions"},Normal,Benign,Benign,None
+2021-05-31:08:23:56,721 DEBUG    [connectionpool.py:437] http://127.0.0.1:55625 "POST /session/fa2d7d07-f642-4cde-b296-217680b9b98b/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-05-31:08:23:56,816 DEBUG    [remote_connection.py:441] Finished Request,Normal,Benign,Benign,None
+2021-05-28:07:27:54,524 DEBUG    [remote_connection.py:441] Finished Request,Normal,Benign,Benign,None
+2021-05-28:07:28:05,817 DEBUG    [remote_connection.py:441] Finished Request,Normal,Benign,Benign,None
+2021-05-28:07:28:25,839 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:40581/session/48eb5c28-8600-4e1f-884d-d2f66bfc9acb/element {"using": "css selector", "value": ".header__actions"},Normal,Benign,Benign,None
+2021-05-28:07:28:25,855 DEBUG    [remote_connection.py:441] Finished Request,Normal,Benign,Benign,None
+2021-05-28:07:28:25,856 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:40581/session/48eb5c28-8600-4e1f-884d-d2f66bfc9acb/element {"using": "link text", "value": "Login"},Normal,Benign,Benign,None
+2021-05-28:07:28:25,971 DEBUG    [connectionpool.py:437] http://127.0.0.1:40581 "POST /session/48eb5c28-8600-4e1f-884d-d2f66bfc9acb/element HTTP/1.1" 404 283,Normal,Benign,Benign,None
+2021-05-26:12:38:44,265 DEBUG    [connectionpool.py:225] Starting new HTTP connection (1): 127.0.0.1:48737,Normal,Benign,Benign,None
+2021-05-26:12:38:50,151 DEBUG    [remote_connection.py:441] Finished Request,Normal,Benign,Benign,None
+2021-05-26:12:39:00,161 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:48737/session/b75a3744-9ac9-4339-b86f-32e1fff35c00/url {"url": "https://privateemail.com/"},Normal,Benign,Benign,None
+2021-05-26:12:39:21,429 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:48737/session/b75a3744-9ac9-4339-b86f-32e1fff35c00/element {"using": "css selector", "value": ".header__actions"},Normal,Benign,Benign,None
+2021-05-26:12:39:21,443 DEBUG    [connectionpool.py:437] http://127.0.0.1:48737 "POST /session/b75a3744-9ac9-4339-b86f-32e1fff35c00/element HTTP/1.1" 200 88,Normal,Benign,Benign,None
+2021-05-26:12:39:21,444 DEBUG    [remote_connection.py:389] POST http://127.0.0.1:48737/session/b75a3744-9ac9-4339-b86f-32e1fff35c00/element {"using": "link text", "value": "Login"},Normal,Benign,Benign,None
+2021-05-26:12:39:21,542 DEBUG    [connectionpool.py:437] http://127.0.0.1:48737 "POST /session/b75a3744-9ac9-4339-b86f-32e1fff35c00/element HTTP/1.1" 404 283,Normal,Benign,Benign,None
+2021-05-26:12:39:21,542 DEBUG    [remote_connection.py:441] Finished Request,Normal,Benign,Benign,None
+2021-05-26:12:39:21,543 ERROR    [worker_check_mail.py:119] Mail check activity failed for mail210@thedapt.xyzdue to Message: Unable to locate element: Login,Normal,Benign,Benign,None
